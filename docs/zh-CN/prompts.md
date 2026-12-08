@@ -2,11 +2,11 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 49 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
+共 50 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。这个合集里常常只是部分提示词：有几位作者只发开头几行、把全文放在回复里，也有人描述的是工作流而不是提示词本身。请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [短片](#short-film) (13)
+- [短片](#short-film) (14)
 - [音乐视频](#music-video) (2)
 - [动画](#anime) (4)
 - [动作](#action) (5)
@@ -311,6 +311,25 @@ Bad Santa, good vibes only.
 
 Created with HappyWan on @Flovaai
 Prompt 👇
+```
+
+### 面包店里的两名特工与穿墙机器人
+
+[@Rukon__Kholifa](https://x.com/Rukon__Kholifa/status/2130374601729515669) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130374601729515669/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130374601729515669?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+#NadouPro @nadou_pro
+
+45 seconds. One prompt. Zero edits.
+
+Two agents. One bakery. One USB.
+Then a robot walked through the wall.
+
+HappyWan just changed the game.
+
+Created with @nadou_pro
+
+Prompt in comments.
 ```
 
 <a id="music-video"></a>
@@ -1086,14 +1105,21 @@ Pushing boundaries of @higgsfield Happywan
 Prompt and assets⬇️
 ```
 
-### 融合埃舍尔与盗梦空间风格的超现实场景
+### 老鹰俯冲并穿过森林瀑布
 
-[@Artedeingenio](https://x.com/Artedeingenio/status/2130370004369768781) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130370004369768781/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130370004369768781?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@LudovicCreator](https://x.com/LudovicCreator/status/2130377046203215908) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130377046203215908/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130377046203215908?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-Imagine Escher meets Inception.
+What would you do with 45 seconds as an eagle? 🦅
 
-Created with HappyWan and one of my signature Midjourney styles.
+I'd dive straight down at 300 km/h.
+Then fly through a forest.
+Then follow a waterfall all the way down.
 
-Want to create something like this? My subscribers have access to all my prompts.
+Watch the dive at 0:10. 👀
+
+Prompt first comment 👇
+
+Made in @magnific with HAPPYWAN 1080 P
+1/2
 ```

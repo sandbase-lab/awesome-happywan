@@ -301,7 +301,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129970446057492802/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129970446057492802/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129970446057492802"
  },
@@ -355,7 +355,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129970948359311768/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129970948359311768/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129970948359311768"
  },
@@ -391,7 +391,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130015921532018693/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130015921532018693/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129971025416958277"
  },
@@ -502,24 +502,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129972471226859867/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129972471226859867"
- },
- {
-  "id": "2129972826379874724",
-  "title": "Santa arguing with a homeowner over a tree",
-  "title_zh": "圣诞老人与房主因树发生争执",
-  "category": "short-film",
-  "author": {
-   "handle": "pumpkherm",
-   "name": "Charles Roman"
-  },
-  "postUrl": "https://x.com/pumpkherm/status/2129972826379874724",
-  "createdAt": "2026-12-07T16:14:29.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129972826379874724/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129972826379874724/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129972826379874724"
  },
  {
   "id": "2129972954612355199",
@@ -991,6 +973,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129977964263846202"
  },
  {
+  "id": "2129979796855664763",
+  "title": "Testing foot and movement consistency with gravity",
+  "title_zh": "测试脚步与动作重力一致性",
+  "category": "comparison",
+  "author": {
+   "handle": "dravenip",
+   "name": "draven"
+  },
+  "postUrl": "https://x.com/dravenip/status/2129979796855664763",
+  "createdAt": "2026-12-07T16:42:11.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129979796855664763/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129979796855664763/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129979796855664763"
+ },
+ {
   "id": "2129980073415422001",
   "title": "Someone eating a burger by the window",
   "title_zh": "在窗边吃汉堡的日常场景",
@@ -1061,6 +1061,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129980544696062334/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129980544696062334"
+ },
+ {
+  "id": "2129980659720462428",
+  "title": "A cinematic video of eating ramen",
+  "title_zh": "吃拉面的电影质感短片",
+  "category": "short-film",
+  "author": {
+   "handle": "sammyrusso03",
+   "name": "Samantha Russo"
+  },
+  "postUrl": "https://x.com/sammyrusso03/status/2129980659720462428",
+  "createdAt": "2026-12-07T16:45:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129980659720462428/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129980659720462428/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129980659720462428"
  },
  {
   "id": "2129980725973955017",
@@ -1349,24 +1367,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129984276783611987/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129984276783611987"
- },
- {
-  "id": "2129984294957240495",
-  "title": "An AI-generated day-in-my-life vlog",
-  "title_zh": "AI生成的一整天日常生活记录Vlog",
-  "category": "short-film",
-  "author": {
-   "handle": "itsPolloAI",
-   "name": "Pollo AI"
-  },
-  "postUrl": "https://x.com/itsPolloAI/status/2129984294957240495",
-  "createdAt": "2026-12-07T17:00:03.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129984294957240495/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129984294957240495/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129984294957240495"
  },
  {
   "id": "2129984353782390823",
@@ -1912,24 +1912,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129991220868813283"
  },
  {
-  "id": "2129991782889054380",
-  "title": "A squirrel standing ground against cobras",
-  "title_zh": "松鼠勇敢对峙眼镜蛇窝",
-  "category": "action",
-  "author": {
-   "handle": "MikuBTC",
-   "name": "Miku"
-  },
-  "postUrl": "https://x.com/MikuBTC/status/2129991782889054380",
-  "createdAt": "2026-12-07T17:29:49.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129991782889054380/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129991782889054380/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129991782889054380"
- },
- {
   "id": "2129993006904143873",
   "title": "Samurai monkeys fighting a giant beast",
   "title_zh": "武士猴大战巨兽战斗场面",
@@ -2123,7 +2105,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129972826379874724/video.mp4",
   "promptShared": false,
-  "featured": 1,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129972826379874724/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2129995349469143242"
  },
@@ -2399,24 +2381,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130003973524562324"
  },
  {
-  "id": "2130005736004489280",
-  "title": "Following an arrow through ancient Rome",
-  "title_zh": "跟随飞箭穿梭于古罗马城",
-  "category": "comparison",
-  "author": {
-   "handle": "eachlabs",
-   "name": "each::labs"
-  },
-  "postUrl": "https://x.com/eachlabs/status/2130005736004489280",
-  "createdAt": "2026-12-07T18:25:15.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130005736004489280/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130005736004489280/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130005736004489280"
- },
- {
   "id": "2130006640787349988",
   "title": "Seamless outfit reveal during a fan turn",
   "title_zh": "扇子转身间实现服装换装变换",
@@ -2522,27 +2486,9 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130009043989397699/video.mp4",
   "promptShared": false,
-  "featured": 0,
+  "featured": 1,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130009043989397699/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130009043989397699"
- },
- {
-  "id": "2130009161945542829",
-  "title": "A 45-second continuous battlefield scene",
-  "title_zh": "45秒长镜头生成的宏大战场场景",
-  "category": "action",
-  "author": {
-   "handle": "daimajinart",
-   "name": "Daimajin大魔神"
-  },
-  "postUrl": "https://x.com/daimajinart/status/2130009161945542829",
-  "createdAt": "2026-12-07T18:38:52.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130009161945542829/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130009161945542829/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130009161945542829"
  },
  {
   "id": "2130009194204148016",
@@ -3273,24 +3219,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130032704364363819"
  },
  {
-  "id": "2130034558716485757",
-  "title": "Single-prompt 45-second video generation demo",
-  "title_zh": "单提示词生成45秒视频演示",
-  "category": "showcase",
-  "author": {
-   "handle": "RyuPixelAi",
-   "name": "RyuPixel - 竜ピクセル"
-  },
-  "postUrl": "https://x.com/RyuPixelAi/status/2130034558716485757",
-  "createdAt": "2026-12-07T20:19:47.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130034558716485757/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130034558716485757/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130034558716485757"
- },
- {
   "id": "2130034973935636557",
   "title": "A full 45-second AI generated scene",
   "title_zh": "单提示词生成的45秒完整场景",
@@ -3363,24 +3291,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130036839901958248"
  },
  {
-  "id": "2130038325046309281",
-  "title": "Trailer showing cities built on giants",
-  "title_zh": "巨兽背负城市的虚构大片预告片",
-  "category": "short-film",
-  "author": {
-   "handle": "theSethian",
-   "name": "Sethian"
-  },
-  "postUrl": "https://x.com/theSethian/status/2130038325046309281",
-  "createdAt": "2026-12-07T20:34:45.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130038325046309281/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130038325046309281/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130038325046309281"
- },
- {
   "id": "2130038564528570874",
   "title": "HappyWan versus Seedance 2.5 side by side",
   "title_zh": "HappyWan与Seedance 2.5效果对比",
@@ -3415,24 +3325,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130039087113687079/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130039087113687079"
- },
- {
-  "id": "2130039977530843512",
-  "title": "Hand-drawn style anime created with HappyWan",
-  "title_zh": "使用HappyWan制作的手绘风格动画",
-  "category": "anime",
-  "author": {
-   "handle": "HelmyPad",
-   "name": "Helmy Pad"
-  },
-  "postUrl": "https://x.com/HelmyPad/status/2130039977530843512",
-  "createdAt": "2026-12-07T20:41:19.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130039977530843512/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130041588097208790/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130039977530843512"
  },
  {
   "id": "2130041588097208790",
@@ -3615,24 +3507,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130049651172921701/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130049651172921701"
- },
- {
-  "id": "2130049655392305651",
-  "title": "A siren, a stray dog, and a story",
-  "title_zh": "警笛、流浪狗与一个小故事",
-  "category": "short-film",
-  "author": {
-   "handle": "NyaiiBubu",
-   "name": "🌸 Bubskyy 🌸"
-  },
-  "postUrl": "https://x.com/NyaiiBubu/status/2130049655392305651",
-  "createdAt": "2026-12-07T21:19:46.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130049655392305651/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130049655392305651/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130049655392305651"
  },
  {
   "id": "2130050141948420112",
@@ -3979,42 +3853,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130067332345262415"
  },
  {
-  "id": "2130068641286619479",
-  "title": "Two timelines separated by glass",
-  "title_zh": "玻璃隔开的两个时间线",
-  "category": "short-film",
-  "author": {
-   "handle": "Fern1z",
-   "name": "Ferniz"
-  },
-  "postUrl": "https://x.com/Fern1z/status/2130068641286619479",
-  "createdAt": "2026-12-07T22:35:13.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130068641286619479/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130068641286619479/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130068641286619479"
- },
- {
-  "id": "2130069368721850732",
-  "title": "Dynamic camera movement video test",
-  "title_zh": "充满临场感的动态镜头视频测试",
-  "category": "showcase",
-  "author": {
-   "handle": "PUNPUNinuhime",
-   "name": "🐶ぷんぷん犬姫🐶｜AI Video & Art"
-  },
-  "postUrl": "https://x.com/PUNPUNinuhime/status/2130069368721850732",
-  "createdAt": "2026-12-07T22:38:06.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130069368721850732/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130069368721850732/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130069368721850732"
- },
- {
   "id": "2130069619511906585",
   "title": "A showcase video created with Higgsfield HappyWan",
   "title_zh": "使用Higgsfield HappyWan生成的展示视频",
@@ -4049,24 +3887,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130069724998373528/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130069724998373528"
- },
- {
-  "id": "2130070966101504183",
-  "title": "Handheld camera duel shot in one take",
-  "title_zh": "单镜头手持摄像机决斗场景",
-  "category": "action",
-  "author": {
-   "handle": "aridot_",
-   "name": "ari."
-  },
-  "postUrl": "https://x.com/aridot_/status/2130070966101504183",
-  "createdAt": "2026-12-07T22:44:27.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130070966101504183/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130070966101504183/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130070966101504183"
  },
  {
   "id": "2130071115351597333",
@@ -4231,24 +4051,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130075616410300608"
  },
  {
-  "id": "2130075661528424563",
-  "title": "A morning routine looking at a smartphone",
-  "title_zh": "清晨看手机的日常瞬间",
-  "category": "showcase",
-  "author": {
-   "handle": "hadairo_202508",
-   "name": "はだかつ"
-  },
-  "postUrl": "https://x.com/hadairo_202508/status/2130075661528424563",
-  "createdAt": "2026-12-07T23:03:07.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130075661528424563/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130075661528424563/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130075661528424563"
- },
- {
   "id": "2130076087132508317",
   "title": "Boss music scene created with HappyWan",
   "title_zh": "自带Boss背景音乐的场景片段",
@@ -4283,24 +4085,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130076225854967808/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130076225854967808"
- },
- {
-  "id": "2130076679741788610",
-  "title": "Dual wielding sword fight anime sequence",
-  "title_zh": "手持折断双刀的剑戟动画场景",
-  "category": "anime",
-  "author": {
-   "handle": "mugi_AI_Art",
-   "name": "むぎ@AIアートのセカイ"
-  },
-  "postUrl": "https://x.com/mugi_AI_Art/status/2130076679741788610",
-  "createdAt": "2026-12-07T23:07:10.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130076679741788610/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130076679741788610/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130076679741788610"
  },
  {
   "id": "2130076818770473033",
@@ -4465,24 +4249,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130080508361249252/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130080508361249252"
- },
- {
-  "id": "2130081050365710703",
-  "title": "A piano in an empty town square",
-  "title_zh": "空旷城镇广场上的一架钢琴",
-  "category": "short-film",
-  "author": {
-   "handle": "WolfRiccardo",
-   "name": "Riccardo Wolf"
-  },
-  "postUrl": "https://x.com/WolfRiccardo/status/2130081050365710703",
-  "createdAt": "2026-12-07T23:24:32.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130081050365710703/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130081050365710703/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130081050365710703"
  },
  {
   "id": "2130086201629524109",
@@ -4704,24 +4470,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130108527712797061"
  },
  {
-  "id": "2130109648942534673",
-  "title": "Diner scene transitioning between anime and live action",
-  "title_zh": "餐厅场景在动漫与真人风格间切换",
-  "category": "anime",
-  "author": {
-   "handle": "PeterKL87",
-   "name": "CodeOneshot"
-  },
-  "postUrl": "https://x.com/PeterKL87/status/2130109648942534673",
-  "createdAt": "2026-12-08T01:18:10.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130109648942534673/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130109648942534673/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130109648942534673"
- },
- {
   "id": "2130117658981052780",
   "title": "Nineties anime giant monster test comparison",
   "title_zh": "90年代动漫巨兽风格对比测试",
@@ -4810,6 +4558,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130122993183682752/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130122993183682752"
+ },
+ {
+  "id": "2130124278427226334",
+  "title": "A girl and her loyal hyena companion",
+  "title_zh": "女孩与忠诚土狼伙伴的故事",
+  "category": "short-film",
+  "author": {
+   "handle": "MrDavids1",
+   "name": "Travis Davids"
+  },
+  "postUrl": "https://x.com/MrDavids1/status/2130124278427226334",
+  "createdAt": "2026-12-08T02:16:18.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130124278427226334/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130124278427226334/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130124278427226334"
  },
  {
   "id": "2130124314402034169",
@@ -4902,24 +4668,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130127728125071765"
  },
  {
-  "id": "2130128334776573986",
-  "title": "Posters coming to life with cinematic transitions",
-  "title_zh": "生动呈现的海报与电影质感转场",
-  "category": "showcase",
-  "author": {
-   "handle": "sereinworld",
-   "name": "serein"
-  },
-  "postUrl": "https://x.com/sereinworld/status/2130128334776573986",
-  "createdAt": "2026-12-08T02:32:25.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130128334776573986/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130128334776573986/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130128334776573986"
- },
- {
   "id": "2130133799363310048",
   "title": "Catch that little rascal animated scene",
   "title_zh": "抓捕那个小家伙的动画场景",
@@ -4936,24 +4684,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130133799363310048/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130133799363310048"
- },
- {
-  "id": "2130136640639402255",
-  "title": "A cinematic dog food advertisement",
-  "title_zh": "电影质感的狗粮广告",
-  "category": "ad",
-  "author": {
-   "handle": "Iancu_ai",
-   "name": "Mr.Iancu"
-  },
-  "postUrl": "https://x.com/Iancu_ai/status/2130136640639402255",
-  "createdAt": "2026-12-08T03:05:25.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130136640639402255/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130136640639402255/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130136640639402255"
  },
  {
   "id": "2130143625170551039",
@@ -5268,24 +4998,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130178714398777491"
  },
  {
-  "id": "2130180575160099240",
-  "title": "A cinematic video test in HappyWan",
-  "title_zh": "HappyWan 视频生成测试",
-  "category": "showcase",
-  "author": {
-   "handle": "musitsune",
-   "name": "ツネ | Tsune | AI Anime"
-  },
-  "postUrl": "https://x.com/musitsune/status/2130180575160099240",
-  "createdAt": "2026-12-08T06:00:00.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130180575160099240/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130180575160099240/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130180575160099240"
- },
- {
   "id": "2130182409513775435",
   "title": "Assassin's Creed AU test",
   "title_zh": "刺客信条设定测试视频",
@@ -5335,7 +5047,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130184735557300514/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 0,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130184735557300514/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130184735557300514"
  },
@@ -5448,24 +5160,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130226747606229214/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130226747606229214"
- },
- {
-  "id": "2130227809775743077",
-  "title": "A Pacific Rim inspired sci-fi battle scene",
-  "title_zh": "环太平洋风格的科幻战斗场景",
-  "category": "action",
-  "author": {
-   "handle": "alexfoxfyr",
-   "name": "Alex"
-  },
-  "postUrl": "https://x.com/alexfoxfyr/status/2130227809775743077",
-  "createdAt": "2026-12-08T09:07:42.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130227809775743077/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130227809775743077/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130227809775743077"
  },
  {
   "id": "2130231663246365129",
@@ -5592,24 +5286,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130238583596581241/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130238583596581241"
- },
- {
-  "id": "2130239387602747397",
-  "title": "Short anime featuring character running up walls",
-  "title_zh": "飞檐走壁的短篇日系动画",
-  "category": "anime",
-  "author": {
-   "handle": "neco1751662",
-   "name": "neco - AI Anime"
-  },
-  "postUrl": "https://x.com/neco1751662/status/2130239387602747397",
-  "createdAt": "2026-12-08T09:53:42.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130239387602747397/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130239387602747397/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130239387602747397"
  },
  {
   "id": "2130239719628013845",
@@ -6208,7 +5884,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130282653769490548/video.mp4",
   "promptShared": false,
-  "featured": 5,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130282653769490548/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130282653769490548"
  },
@@ -6737,27 +6413,9 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130327531727560817/video.mp4",
   "promptShared": true,
   "promptText": "Pushing boundaries of @higgsfield Happywan\n\nPrompt and assets⬇️",
-  "featured": null,
+  "featured": 5,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130327531727560817/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130327531727560817"
- },
- {
-  "id": "2130327859428495698",
-  "title": "HappyWan audio and character generation test",
-  "title_zh": "HappyWan声音与人物生成测试",
-  "category": "showcase",
-  "author": {
-   "handle": "jackzhang123vip",
-   "name": "梦老湿 Dream AI"
-  },
-  "postUrl": "https://x.com/jackzhang123vip/status/2130327859428495698",
-  "createdAt": "2026-12-08T15:45:15.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130327859428495698/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130327859428495698/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130327859428495698"
  },
  {
   "id": "2130334350998913486",
@@ -6905,6 +6563,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130348161319538714"
  },
  {
+  "id": "2130348335911333933",
+  "title": "Perfume commercial test comparing HappyWan and Seedance",
+  "title_zh": "HappyWan与Seedance香水广告测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "MrsOliviA__",
+   "name": "Mrs Olivia🚀📊"
+  },
+  "postUrl": "https://x.com/MrsOliviA__/status/2130348335911333933",
+  "createdAt": "2026-12-08T17:06:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130353196245655604/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130353196245655604/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130348335911333933"
+ },
+ {
   "id": "2130349736754282801",
   "title": "Hamster superhero versus robot vacuum driven by cat",
   "title_zh": "仓鼠超级英雄对决猫咪驾驶的扫地机",
@@ -6996,6 +6672,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130352147661242704"
  },
  {
+  "id": "2130353196245655604",
+  "title": "Perfume commercial comparison between HappyWan and Seedance",
+  "title_zh": "HappyWan与Seedance香水广告对比",
+  "category": "comparison",
+  "author": {
+   "handle": "munzxsdv",
+   "name": "Alex Bitoshi"
+  },
+  "postUrl": "https://x.com/munzxsdv/status/2130353196245655604",
+  "createdAt": "2026-12-08T17:25:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130353196245655604/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130353196245655604/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130353196245655604"
+ },
+ {
   "id": "2130355100832907702",
   "title": "Fox samurai fighting wolf on neon rooftops",
   "title_zh": "霓虹屋顶上的狐狸武士对决白袍狼",
@@ -7012,6 +6706,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130355100832907702/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130355100832907702"
+ },
+ {
+  "id": "2130356918325739646",
+  "title": "A continuous single shot narrative video",
+  "title_zh": "单镜头连续叙事短片",
+  "category": "short-film",
+  "author": {
+   "handle": "EHuanglu",
+   "name": "el.cine"
+  },
+  "postUrl": "https://x.com/EHuanglu/status/2130356918325739646",
+  "createdAt": "2026-12-08T17:40:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130356918325739646/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130356918325739646/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130356918325739646"
  },
  {
   "id": "2130357132281151579",
@@ -7068,22 +6780,22 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130357944617513128"
  },
  {
-  "id": "2130362065512792119",
-  "title": "Hypercar turns into a horse on collapsed bridge",
-  "title_zh": "断桥上超跑变身骏马",
-  "category": "short-film",
+  "id": "2130358828151841085",
+  "title": "Seedance 2.5 vs HappyWan video model comparison",
+  "title_zh": "Seedance 2.5与HappyWan对比展示",
+  "category": "comparison",
   "author": {
-   "handle": "_CrownDEX",
-   "name": "CrownDEX"
+   "handle": "HumanBeing34061",
+   "name": "AI/Human Being"
   },
-  "postUrl": "https://x.com/_CrownDEX/status/2130362065512792119",
-  "createdAt": "2026-12-08T18:01:11.000Z",
+  "postUrl": "https://x.com/HumanBeing34061/status/2130358828151841085",
+  "createdAt": "2026-12-08T17:48:19.000Z",
   "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130362065512792119/video.mp4",
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130358828151841085/video.mp4",
   "promptShared": false,
   "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130362065512792119/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130362065512792119"
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130358828151841085/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130358828151841085"
  },
  {
   "id": "2130364247418839365",
@@ -7140,6 +6852,42 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130367917531308530"
  },
  {
+  "id": "2130368031927025749",
+  "title": "Carnival swing motion comparison between models",
+  "title_zh": "嘉年华旋转秋千动态效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "ANWARMAQSO0D",
+   "name": "Anwar Maqsood| Ai"
+  },
+  "postUrl": "https://x.com/ANWARMAQSO0D/status/2130368031927025749",
+  "createdAt": "2026-12-08T18:24:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130368031927025749/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130368031927025749/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130368031927025749"
+ },
+ {
+  "id": "2130369099167313924",
+  "title": "Wireless earbuds commercial test comparing HappyWan and Seedance",
+  "title_zh": "无线耳机商业广告对比测试",
+  "category": "comparison",
+  "author": {
+   "handle": "BaronAI_",
+   "name": "Baron AI"
+  },
+  "postUrl": "https://x.com/BaronAI_/status/2130369099167313924",
+  "createdAt": "2026-12-08T18:29:08.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130369099167313924/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130369099167313924/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130369099167313924"
+ },
+ {
   "id": "2130369321117602033",
   "title": "Dramatic mountain helicopter rescue scene",
   "title_zh": "惊心动魄的高山直升机救援场景",
@@ -7158,25 +6906,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130369321117602033"
  },
  {
-  "id": "2130370004369768781",
-  "title": "Surreal world mixing Escher and Inception styles",
-  "title_zh": "融合埃舍尔与盗梦空间风格的超现实场景",
-  "category": "showcase",
-  "author": {
-   "handle": "Artedeingenio",
-   "name": "OscarAI"
-  },
-  "postUrl": "https://x.com/Artedeingenio/status/2130370004369768781",
-  "createdAt": "2026-12-08T18:32:44.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130370004369768781/video.mp4",
-  "promptShared": true,
-  "promptText": "Imagine Escher meets Inception.\n\nCreated with HappyWan and one of my signature Midjourney styles.\n\nWant to create something like this? My subscribers have access to all my prompts.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130370004369768781/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130370004369768781"
- },
- {
   "id": "2130370192027095051",
   "title": "A chef's worst nightmare walks out of kitchen",
   "title_zh": "大厨的终极噩梦走出厨房",
@@ -7193,6 +6922,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130370192027095051/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130370192027095051"
+ },
+ {
+  "id": "2130371223234453894",
+  "title": "Animated store chase comparison between models",
+  "title_zh": "商店追逐动画多模型效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "SiffaAi",
+   "name": "Siffa Ai Tech & Tools"
+  },
+  "postUrl": "https://x.com/SiffaAi/status/2130371223234453894",
+  "createdAt": "2026-12-08T18:37:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130371223234453894/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130371223234453894/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130371223234453894"
  },
  {
   "id": "2130371783589326870",
@@ -7231,21 +6978,275 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130373555758276911"
  },
  {
-  "id": "2130374706696167905",
-  "title": "The singularity visual concept",
-  "title_zh": "奇点视觉概念短片",
-  "category": "showcase",
+  "id": "2130373799950582183",
+  "title": "Action camera water physics comparison test",
+  "title_zh": "运动相机水下物理效果对比测试",
+  "category": "comparison",
   "author": {
-   "handle": "everestchris6",
-   "name": "Chris"
+   "handle": "MR_Tahsin_",
+   "name": "Mr Tahsin Official"
   },
-  "postUrl": "https://x.com/everestchris6/status/2130374706696167905",
-  "createdAt": "2026-12-08T18:51:25.000Z",
+  "postUrl": "https://x.com/MR_Tahsin_/status/2130373799950582183",
+  "createdAt": "2026-12-08T18:47:48.000Z",
   "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130374706696167905/video.mp4",
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130373799950582183/video.mp4",
   "promptShared": false,
   "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130374706696167905/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130374706696167905"
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130373799950582183/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130373799950582183"
+ },
+ {
+  "id": "2130374416928252114",
+  "title": "Commercial-length generation test with HappyWan",
+  "title_zh": "HappyWan商业长度视频生成测试",
+  "category": "showcase",
+  "author": {
+   "handle": "Caden_Flux",
+   "name": "Caden Flux"
+  },
+  "postUrl": "https://x.com/Caden_Flux/status/2130374416928252114",
+  "createdAt": "2026-12-08T18:50:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130374416928252114/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130374416928252114/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130374416928252114"
+ },
+ {
+  "id": "2130374601729515669",
+  "title": "Two agents in a bakery and a wall robot",
+  "title_zh": "面包店里的两名特工与穿墙机器人",
+  "category": "short-film",
+  "author": {
+   "handle": "Rukon__Kholifa",
+   "name": "Rukon"
+  },
+  "postUrl": "https://x.com/Rukon__Kholifa/status/2130374601729515669",
+  "createdAt": "2026-12-08T18:51:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130374601729515669/video.mp4",
+  "promptShared": true,
+  "promptText": "#NadouPro @nadou_pro\n\n45 seconds. One prompt. Zero edits.\n\nTwo agents. One bakery. One USB.\nThen a robot walked through the wall.\n\nHappyWan just changed the game.\n\nCreated with @nadou_pro\n\nPrompt in comments.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130374601729515669/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130374601729515669"
+ },
+ {
+  "id": "2130376482250011103",
+  "title": "Rom-com scene inspired by the 2000s",
+  "title_zh": "2000年代风格爱情喜剧场景",
+  "category": "short-film",
+  "author": {
+   "handle": "MelinaVale14",
+   "name": "Melina Vale"
+  },
+  "postUrl": "https://x.com/MelinaVale14/status/2130376482250011103",
+  "createdAt": "2026-12-08T18:58:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130376482250011103/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130376482250011103/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130376482250011103"
+ },
+ {
+  "id": "2130377046203215908",
+  "title": "An eagle diving and flying through a forest waterfall",
+  "title_zh": "老鹰俯冲并穿过森林瀑布",
+  "category": "showcase",
+  "author": {
+   "handle": "LudovicCreator",
+   "name": "LudovicCreator"
+  },
+  "postUrl": "https://x.com/LudovicCreator/status/2130377046203215908",
+  "createdAt": "2026-12-08T19:00:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130377046203215908/video.mp4",
+  "promptShared": true,
+  "promptText": "What would you do with 45 seconds as an eagle? 🦅\n\nI'd dive straight down at 300 km/h.\nThen fly through a forest.\nThen follow a waterfall all the way down.\n\nWatch the dive at 0:10. 👀\n\nPrompt first comment 👇\n\nMade in @magnific with HAPPYWAN 1080 P\n1/2",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130377046203215908/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130377046203215908"
+ },
+ {
+  "id": "2130384195021365693",
+  "title": "Palace dance comparison between HappyWan and Seedance",
+  "title_zh": "HappyWan与Seedance宫殿舞蹈对比",
+  "category": "comparison",
+  "author": {
+   "handle": "AIwithNatalia",
+   "name": "Natalia"
+  },
+  "postUrl": "https://x.com/AIwithNatalia/status/2130384195021365693",
+  "createdAt": "2026-12-08T19:29:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130384195021365693/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130384195021365693/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130384195021365693"
+ },
+ {
+  "id": "2130384945474335173",
+  "title": "Scene blocked in Blender and animated via agents",
+  "title_zh": "Blender搭建并由智能体生成的动画场景",
+  "category": "showcase",
+  "author": {
+   "handle": "mattshumer_",
+   "name": "Matt Shumer"
+  },
+  "postUrl": "https://x.com/mattshumer_/status/2130384945474335173",
+  "createdAt": "2026-12-08T19:32:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130384945474335173/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130384945474335173/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130384945474335173"
+ },
+ {
+  "id": "2130387910570783105",
+  "title": "Render of a Quidditch match in Draconia",
+  "title_zh": "德拉科尼亚魁地奇比赛测试渲染",
+  "category": "action",
+  "author": {
+   "handle": "AIllusionC",
+   "name": "A-Illusion Creative"
+  },
+  "postUrl": "https://x.com/AIllusionC/status/2130387910570783105",
+  "createdAt": "2026-12-08T19:43:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130387910570783105/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130387910570783105/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130387910570783105"
+ },
+ {
+  "id": "2130388875000344712",
+  "title": "Sci-fi horror scene aboard an abandoned spaceship",
+  "title_zh": "废弃宇宙飞船上的科幻惊悚场景",
+  "category": "short-film",
+  "author": {
+   "handle": "tolik12308",
+   "name": "Tolik"
+  },
+  "postUrl": "https://x.com/tolik12308/status/2130388875000344712",
+  "createdAt": "2026-12-08T19:47:43.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130388875000344712/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130388875000344712/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130388875000344712"
+ },
+ {
+  "id": "2130392882943279493",
+  "title": "A desert swordfight against three mechs",
+  "title_zh": "荒漠中对战三台机甲的剑斗",
+  "category": "comparison",
+  "author": {
+   "handle": "lolita_9dzz",
+   "name": "AR"
+  },
+  "postUrl": "https://x.com/lolita_9dzz/status/2130392882943279493",
+  "createdAt": "2026-12-08T20:03:38.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130392882943279493/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130392882943279493/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130392882943279493"
+ },
+ {
+  "id": "2130398338034143320",
+  "title": "A talking parrot reveals a secret",
+  "title_zh": "会说话的鹦鹉揭开秘密",
+  "category": "anime",
+  "author": {
+   "handle": "shishirdotai",
+   "name": "shishir.ai"
+  },
+  "postUrl": "https://x.com/shishirdotai/status/2130398338034143320",
+  "createdAt": "2026-12-08T20:25:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130398338034143320/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130398338034143320/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130398338034143320"
+ },
+ {
+  "id": "2130401791309402148",
+  "title": "Jujutsu Kaisen final scene animated from manga",
+  "title_zh": "咒术回战最终场景漫画转动画",
+  "category": "anime",
+  "author": {
+   "handle": "EHuanglu",
+   "name": "el.cine"
+  },
+  "postUrl": "https://x.com/EHuanglu/status/2130401791309402148",
+  "createdAt": "2026-12-08T20:39:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130401791309402148/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130401791309402148/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130401791309402148"
+ },
+ {
+  "id": "2130407077151674580",
+  "title": "A night scene in Neon Requiem",
+  "title_zh": "霓虹安魂曲中的夜景短片",
+  "category": "showcase",
+  "author": {
+   "handle": "ToshiArte",
+   "name": "Toshi"
+  },
+  "postUrl": "https://x.com/ToshiArte/status/2130407077151674580",
+  "createdAt": "2026-12-08T21:00:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130407077151674580/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130407077151674580/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130407077151674580"
+ },
+ {
+  "id": "2130407222543053042",
+  "title": "A small red Santa boot left in snow",
+  "title_zh": "雪人圣诞老人留下的小红靴",
+  "category": "short-film",
+  "author": {
+   "handle": "Me_Rock369",
+   "name": "みろく（MIROKU）"
+  },
+  "postUrl": "https://x.com/Me_Rock369/status/2130407222543053042",
+  "createdAt": "2026-12-08T21:00:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130407222543053042/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130407222543053042/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130407222543053042"
+ },
+ {
+  "id": "2130407294894751768",
+  "title": "Testing Nano Banana 3 with HappyWan",
+  "title_zh": "测试Nano Banana 3与HappyWan",
+  "category": "showcase",
+  "author": {
+   "handle": "madmadhere",
+   "name": "Madi ✦"
+  },
+  "postUrl": "https://x.com/madmadhere/status/2130407294894751768",
+  "createdAt": "2026-12-08T21:00:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130407294894751768/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130407294894751768/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/happywan/2130407294894751768"
  }
 ]

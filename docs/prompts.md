@@ -2,11 +2,11 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-49 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
+50 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. On this collection that is often a partial prompt: several creators post the opening lines and put the rest in a reply, and some describe the workflow instead of pasting it. Open the post on X to read the thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (13)
+- [Short films](#short-film) (14)
 - [Music videos](#music-video) (2)
 - [Anime](#anime) (4)
 - [Action](#action) (5)
@@ -311,6 +311,25 @@ Bad Santa, good vibes only.
 
 Created with HappyWan on @Flovaai
 Prompt 👇
+```
+
+### Two agents in a bakery and a wall robot
+
+[@Rukon__Kholifa](https://x.com/Rukon__Kholifa/status/2130374601729515669) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130374601729515669/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130374601729515669?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+#NadouPro @nadou_pro
+
+45 seconds. One prompt. Zero edits.
+
+Two agents. One bakery. One USB.
+Then a robot walked through the wall.
+
+HappyWan just changed the game.
+
+Created with @nadou_pro
+
+Prompt in comments.
 ```
 
 <a id="music-video"></a>
@@ -1086,14 +1105,21 @@ Pushing boundaries of @higgsfield Happywan
 Prompt and assets⬇️
 ```
 
-### Surreal world mixing Escher and Inception styles
+### An eagle diving and flying through a forest waterfall
 
-[@Artedeingenio](https://x.com/Artedeingenio/status/2130370004369768781) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130370004369768781/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130370004369768781?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@LudovicCreator](https://x.com/LudovicCreator/status/2130377046203215908) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130377046203215908/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130377046203215908?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-Imagine Escher meets Inception.
+What would you do with 45 seconds as an eagle? 🦅
 
-Created with HappyWan and one of my signature Midjourney styles.
+I'd dive straight down at 300 km/h.
+Then fly through a forest.
+Then follow a waterfall all the way down.
 
-Want to create something like this? My subscribers have access to all my prompts.
+Watch the dive at 0:10. 👀
+
+Prompt first comment 👇
+
+Made in @magnific with HAPPYWAN 1080 P
+1/2
 ```
