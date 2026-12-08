@@ -2,13 +2,13 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 39 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
+共 41 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。这个合集里常常只是部分提示词：有几位作者只发开头几行、把全文放在回复里，也有人描述的是工作流而不是提示词本身。请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [短片](#short-film) (10)
+- [短片](#short-film) (11)
 - [音乐视频](#music-video) (2)
-- [动画](#anime) (4)
+- [动画](#anime) (5)
 - [动作](#action) (5)
 - [广告](#ad) (2)
 - [测试对比](#comparison) (5)
@@ -275,6 +275,16 @@ a baby, a crab, five pocket dragons and a waterfall flight, all in one generatio
 (Prompt below) #HappyWan
 ```
 
+### 纽约的圣诞故事
+
+[@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2130255102304833733) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130255102304833733/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130255102304833733?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+A Christmas in New York, made with Higgsfield HappyWan.🎄💋
+
+Every prompt is under the post. Copy it, swap the heroine, post yours before Christmas 👇
+```
+
 <a id="music-video"></a>
 
 ## 音乐视频
@@ -353,6 +363,20 @@ I typed one sentence: anime fight after school.
 Claude broke it into shots and sent them to Higgsfield HappyWan through the Higgsfield MCP. this is what came back 
 
 please watch until the purple blast!!!!
+```
+
+### 二次元动漫风格烹饪蒜油意面
+
+[@YaReYaRu30Life](https://x.com/YaReYaRu30Life/status/2130185502150345202) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130185502150345202/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130185502150345202?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Higgsfield HappyWan
+Anime Cooking
+「ペペロンチーノ」
+
+指定:2Dアニメ（透明感セル）
+料理の舞台背景:
+朝のイタリアのキッチン
 ```
 
 ### 90年代OVA风格高速对决动画
@@ -883,14 +907,16 @@ What makes it particularly interesting for filmmaking is its cinematic lighting,
 Check the prompt 👇🏻
 ```
 
-### 人物对着镜头数手指到十
+### HappyWan模型的初次测试生成
 
-[@patrickassale](https://x.com/patrickassale/status/2130024356038201846) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130024356038201846/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130024356038201846?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@Haydar_web3](https://x.com/Haydar_web3/status/2130045924218974293) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130045924218974293/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130045924218974293?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-We were so close with HappyWan 🤏🏾
+the new HappyWan is insane 🤯
 
-Prompt: One continuous static shot, no cuts. A person looks directly at the camera and counts from one to ten, holding up the corresponding number of fingers as they say each number.
+first try and it blew my mind 
+
+created with @OiiOii_AI + prompt and assets in the comments
 ```
 
 ### 高自由度生成的震撼动态视频

@@ -2,13 +2,13 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-39 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
+41 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. On this collection that is often a partial prompt: several creators post the opening lines and put the rest in a reply, and some describe the workflow instead of pasting it. Open the post on X to read the thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (10)
+- [Short films](#short-film) (11)
 - [Music videos](#music-video) (2)
-- [Anime](#anime) (4)
+- [Anime](#anime) (5)
 - [Action](#action) (5)
 - [Ads](#ad) (2)
 - [Tests & comparisons](#comparison) (5)
@@ -275,6 +275,16 @@ a baby, a crab, five pocket dragons and a waterfall flight, all in one generatio
 (Prompt below) #HappyWan
 ```
 
+### A Christmas story set in New York
+
+[@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2130255102304833733) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130255102304833733/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130255102304833733?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+A Christmas in New York, made with Higgsfield HappyWan.🎄💋
+
+Every prompt is under the post. Copy it, swap the heroine, post yours before Christmas 👇
+```
+
 <a id="music-video"></a>
 
 ## Music videos
@@ -353,6 +363,20 @@ I typed one sentence: anime fight after school.
 Claude broke it into shots and sent them to Higgsfield HappyWan through the Higgsfield MCP. this is what came back 
 
 please watch until the purple blast!!!!
+```
+
+### Anime cooking of aglio e olio
+
+[@YaReYaRu30Life](https://x.com/YaReYaRu30Life/status/2130185502150345202) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130185502150345202/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130185502150345202?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Higgsfield HappyWan
+Anime Cooking
+「ペペロンチーノ」
+
+指定:2Dアニメ（透明感セル）
+料理の舞台背景:
+朝のイタリアのキッチン
 ```
 
 ### Retro nineties OVA high-speed battle anime
@@ -883,14 +907,16 @@ What makes it particularly interesting for filmmaking is its cinematic lighting,
 Check the prompt 👇🏻
 ```
 
-### Person counting to ten on their fingers
+### First test generation with HappyWan
 
-[@patrickassale](https://x.com/patrickassale/status/2130024356038201846) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130024356038201846/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130024356038201846?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@Haydar_web3](https://x.com/Haydar_web3/status/2130045924218974293) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130045924218974293/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130045924218974293?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-We were so close with HappyWan 🤏🏾
+the new HappyWan is insane 🤯
 
-Prompt: One continuous static shot, no cuts. A person looks directly at the camera and counts from one to ten, holding up the corresponding number of fingers as they say each number.
+first try and it blew my mind 
+
+created with @OiiOii_AI + prompt and assets in the comments
 ```
 
 ### Dynamic video generation test with prompt
