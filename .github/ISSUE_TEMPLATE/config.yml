@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Watch and recreate the videos on SandBase Lab / 在 SandBase Lab 观看并复刻
+    url: https://www.sandbase.ai/lab/ai-videos/happywan?utm_source=github&utm_medium=issue&utm_campaign=awesome-happywan
+    about: Full-size playback, prompts and one-click Recreate with HappyWan. / 大屏播放、提示词和一键复刻。
+  - name: Run HappyWan / 调用 HappyWan
+    url: https://www.sandbase.ai/model/alibaba/happywan/text-to-video/text-to-video?utm_source=github&utm_medium=issue&utm_campaign=awesome-happywan
+    about: Model page with pricing and API access on SandBase. / SandBase 模型页：价格与 API。
