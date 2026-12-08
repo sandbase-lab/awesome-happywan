@@ -2,21 +2,51 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-43 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
+46 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. On this collection that is often a partial prompt: several creators post the opening lines and put the rest in a reply, and some describe the workflow instead of pasting it. Open the post on X to read the thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (10)
+- [Short films](#short-film) (11)
 - [Music videos](#music-video) (2)
-- [Anime](#anime) (3)
-- [Action](#action) (7)
+- [Anime](#anime) (4)
+- [Action](#action) (5)
 - [Ads](#ad) (2)
 - [Tests & comparisons](#comparison) (6)
-- [Model showcases](#showcase) (13)
+- [Model showcases](#showcase) (16)
 
 <a id="short-film"></a>
 
 ## Short films
+
+### Cinematic jazz lounge one take sequence
+
+[@Arvin010717](https://x.com/Arvin010717/status/2130023143310020615) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130023143310020615/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130023143310020615?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+45-second unbroken one-take sequence. Cinematic motion and lighting crafted with Higgsfield HappyWan.
+
+ prompt👇
+
+[STYLE LOCK]
+① Cinematic live-action European luxury jazz-lounge thriller, 35mm anamorphic Hollywood film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
+② Grounded ultra-high-budget Art-Deco architectural realism, fluted brushed-brass columns, ornate geometric railings, tiered crystal chandeliers, dark walnut and polished emerald-green marble surfaces, rich silk, velvet, and tuxedo fabrics, natural matte pore-level skin texture.
+③ Rich nocturnal warm-gold tungsten and deep emerald-teal nocturnal color palette, subtle Kodak Vision3 500T film grain, lush filmic contrast with clean highlights.
+④ Single uninterrupted fluid crane-to-Steadicam continuous camera movement for the entire 45 seconds gliding along the upper mezzanine, plunging vertically past railings and chandelier down into the crowded hall, weaving past guests and waiters, and surging through a parting crowd gap to the bar, strictly zero hard cuts, zero jump cuts, zero dissolves.
+⑤ Lighting Authority: Match the exact nocturnal Art-Deco illumination, color temperature, and warm-cool atmosphere of @场景_欧陆鎏金双层爵士酒廊_空镜.jpg throughout the entire 45-second continuous take. Warm golden practical light from the mezzanine sconces and central tiered crystal chandelier sculpts the platinum-blonde hair and flowing ivory-white silk gown of 维多利亚 against the dark-suited escort on the upper balcony; as the camera plunges downward into the bustling main lounge, rich warm chandelier spill blends with cool deep emerald-teal shadows across tuxedoed guests; at the rear curved cocktail bar, warm amber backlight from the illuminated liquor shelves creates a crisp golden rim highlight along the wavy dark brown hair, jawline, and deep caramel velvet shoulders of 丹尼尔. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the bar props strictly using the jazz lounge's practical nocturnal lighting.
+⑥ Realistic Western adult actor facial bone structures and sharp restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.
+⑦ Authentic physical gravity on crane descent, flowing silk cape motion, bustling gala passersby parallax, smooth whiskey glass set-down, and crisp card slide across polished marble.
+⑧ Dialogue delivered in poised, grounded natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting solely through eyes, brow, and composed posture.
+[参考图锚定]
+- @[图片 1](image_1) ：欧陆复古 Art-Deco 双层挑高爵士酒廊的二楼拉丝铜柱回廊、雕花铜栏杆、多层水晶吊灯、一楼下沉爵士舞台与远端翡翠大理石背光吧台的建筑结构与夜间冷暖光色权威参考（仅锁定建筑空间与光色，camera angle defined by the shot text only）。
+- @[图片 3](image_3)：欧美铂金金发女掌舵人维多利亚（38岁）的面部身份、复古侧分波浪铂金低盘发、灰蓝眼眸、象牙白垂坠真丝长礼服与同色长披肩、左腕祖母绿宽镯与象牙白高跟鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。
+- @[图片 2](image_2)：欧美男对家丹尼尔（41岁）的面部身份、微卷深棕背头、克制短胡茬、灰绿眼眸、深焦糖棕丝绒单排扣晚礼西装、敞领黑色真丝衬衫、炭黑西裤与左腕精钢表外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。
+- @[图片 4](image_4)：吧台桌面哑光黑金属镶暗红烫金徽章贵宾黑卡与厚底棱面水晶威士忌低球杯（内含单块方冰与琥珀酒液）的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按酒廊实景环境受光，camera angle defined by the shot text only）。
+[GEO场景地板锁]
+- 整条 45 秒视频严格发生在同一座双层挑高的欧陆复古 Art-Deco 鎏金爵士酒廊内：上方北侧为带拉丝黄铜圆柱与几何雕花铜栏杆的二楼环绕回廊（尽头通向私人包厢拱门），中央挑空处垂挂多层暖金水晶大吊灯，下方一楼宽阔大厅中央设有低矮圆形爵士乐队演奏台（三名黑西装乐手演奏萨克斯、低音提琴与鼓刷），周围满布穿深黑晚礼服与深绿丝绒长裙的交谈宾客，大厅南端是一张长条弧形翡翠大理石吧台，吧台后方是高耸的玻璃酒架。
+[空间与站位声明]
+- 立体双层动线与接力关系：0.0s–9.5s 维多利亚居中（象牙白长礼服在深色人群中醒目凸显），前方由一名穿黑领结燕尾服的酒廊领班经理引导、后方紧随两名穿笔挺黑西装的随行，沿二楼回廊自左向右优雅前行；9.5s–18.5s 维多利亚一行拐入二楼右上角包厢门，摄影机脱离二楼沿垂直弧线越过铜栏杆、斜擦水晶吊灯俯冲降落至一楼人眼高度；18.5s–27.5s 领班经理自弧形楼梯疾步走下穿过一楼热闹人群向右赶向吧台方向，摄影机横移跟拍经理穿梭宾客；27.5s–45.0s 领班离画后，前景宾客向两侧微让出一条笔直缝隙，摄影机笔直高速前推直抵弧形翡翠大理石吧台右侧，锁定斜坐于高脚凳、面朝大厅一侧的丹尼尔。
+- 六重前景实体遮挡与穿行人物清单：0.0s–1.4s 二楼近距拉丝黄铜圆柱遮挡滑出；3.0s–9.0s 连续三根拉丝黄铜竖柱与雕花铜栏杆在前景有节奏横掠；11.5s–14.0s 多层水晶吊灯璀璨边缘自前景斜擦掠过；20.5s–21.4s 1 名高举银托盘满载香槟杯的黑马甲侍者自右向左近距横穿前景；24.0s–25.2s 1…
+```
 
 ### Peregrine falcon flight across a city
 
@@ -371,6 +401,18 @@ Maximum sakuga, maximum contrast, maximum sparkle.
 @capcutapp_jp
 ```
 
+### Action Fighting Girls Using Maneuver Gear
+
+[@mi7_crypto](https://x.com/mi7_crypto/status/2130288195560702005) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130288195560702005/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130288195560702005?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+集結＆共闘...( ;∀;) 格闘少女
+立体起動装置的なアクション...(*'▽')!!
+
+Made in Higgsfield / Higgsfield HappyWan
+↓Prompt公開中
+```
+
 <a id="action"></a>
 
 ## Action
@@ -490,30 +532,6 @@ A GIANT RED MECH JUST WENT THROUGH A BUS STOP AND THE CAMERA WAS STANDING RIGHT 
 Made with HappyWan on Higgsfield. With the Higgsfield MCP you can start from a line like "red mech fights a kaiju in the rain, camera on the street" and let your agent take it from there
 ```
 
-### A high intensity dance performance in a gym
-
-[@tarumainfo](https://x.com/tarumainfo/status/2130170631257993414) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130170631257993414/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130170631257993414?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Let's dance 💃🧑‍🩰
-
-with HappyWan (720p).
-
----
-
-Prompt:
-
-Generate a high-intensity, continuous one-take (oner) dance performance featuring multiple dancers in a gritty, industrial gym. The cinematography utilizes a "push-pull" kinetic camera. Each person has quick showoff dance with their unique dance style. 
-
-Dancers: <photo> as Character
-
-Avoid generic dance movements; aim for a grand spectacle with the camera orbiting each character.
-
-Make sure each dancer has a unique wardrobe that differs from the image reference. Avoid generic camera movements and repeated angles.
-
-Avoid duplicated cast members and glitchy movements. Ensure match-on-action transitions and steady eyeline alignment across opposing character setups.
-```
-
 ### Hollywood action-thriller scene in underground garage
 
 [@Xaroon_x](https://x.com/Xaroon_x/status/2130177214079717744) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130177214079717744/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130177214079717744?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
@@ -576,28 +594,6 @@ ENVIRONMENT: Maintain the exact garage layout, yellow SUV, cracked windshield, m
 CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated close-ups and consistent 180-degree screen direction. Original intense Hollywood orchestral-electronic soundtrack with synchronized engines, tire screeches, footsteps, gunfire, impacts, debris, reload sounds and door movement.
 
 FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.
-```
-
-### One-Take Dance Performance in an Industrial Gym
-
-[@woleswoosh](https://x.com/woleswoosh/status/2130253117065494693) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130253117065494693/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130253117065494693?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Lol not perfect but @HappyWanAI  still nailed it. 
-
-Prompt:
-
-generate: Generate a high-intensity, continuous one-take (oner) dance performance featuring multiple dancers in a gritty, industrial gym. The cinematography utilizes a "push-pull" kinetic camera. Each person has quick showoff dance with their unique dance style. 
-
-Dancers: (please extract characther from here: https://studio.taruma.my.id/?tab=roster) as Character and upload it on the platform
-
-Avoid generic dance movements; aim for a grand spectacle with the camera orbiting each character.
-
-Make sure each dancer has a unique wardrobe that differs from the image reference. Avoid generic camera movements and repeated angles.
-
-Avoid duplicated cast members and glitchy movements. Ensure match-on-action transitions and steady eyeline alignment across opposing character setups.
-
-#HappyWan
 ```
 
 ### Alexander the Great vs Genghis Khan
@@ -1008,4 +1004,38 @@ HappyWan Prime (@HappyWanAI) is seriously impressive! Every character and timest
 Cowgirl in the hood (Prompt below)
 
 #HappyWan
+```
+
+### A single continuous forty-five-second video generation
+
+[@MayorKingAI](https://x.com/MayorKingAI/status/2130317687293382823) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130317687293382823/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130317687293382823?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+45 seconds of video in a single generation for 1/3 of what I’d pay with Seedance 2.5 at 720p.
+
+Made with HappyWan on Magnific. No cuts, no clips stitched together.
+
+Generated at 720p and upscaled to 4K with Topaz Starlight Precise 2.6. Music by Suno.
+
+Prompt below
+```
+
+### Video generation test with HappyWan
+
+[@maxescu](https://x.com/maxescu/status/2130324837054963857) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130324837054963857/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130324837054963857?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+HappyWan is really fun!
+
+Prompt below:
+```
+
+### Pushing limits with Higgsfield HappyWan
+
+[@D_studioproject](https://x.com/D_studioproject/status/2130327531727560817) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130327531727560817/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130327531727560817?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Pushing boundaries of @higgsfield Happywan
+
+Prompt and assets⬇️
 ```
