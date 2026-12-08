@@ -2,14 +2,14 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-42 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
+43 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. On this collection that is often a partial prompt: several creators post the opening lines and put the rest in a reply, and some describe the workflow instead of pasting it. Open the post on X to read the thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (9)
+- [Short films](#short-film) (10)
 - [Music videos](#music-video) (2)
-- [Anime](#anime) (4)
-- [Action](#action) (6)
+- [Anime](#anime) (3)
+- [Action](#action) (7)
 - [Ads](#ad) (2)
 - [Tests & comparisons](#comparison) (6)
 - [Model showcases](#showcase) (13)
@@ -251,6 +251,14 @@ A Christmas in New York, made with Higgsfield HappyWan.🎄💋
 Every prompt is under the post. Copy it, swap the heroine, post yours before Christmas 👇
 ```
 
+### A short film made with Happywan
+
+[@Uncanny_Harry](https://x.com/Uncanny_Harry/status/2130298215920542152) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130298215920542152/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130298215920542152?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Happywan is here (aka Black Falcon) and it's a fantastic new model with incredible prompt adherence, image quality, Omni mode with 70 references and 45 second generations. I got early access to it and made this short with 2 prompts each run twice then edited together. Prompts in the replies! 👇http://happywan.com/
+```
+
 <a id="music-video"></a>
 
 ## Music videos
@@ -317,18 +325,6 @@ A Dark Lord lands in a quiet neighborhood and meets the one person he can't beat
 Hand-drawn anime comedy made with HappyWan
 
 Prompt in the reply
-```
-
-### Anime fight after school
-
-[@charlenehtz](https://x.com/charlenehtz/status/2130112225398378973) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130112225398378973/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130112225398378973?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-I typed one sentence: anime fight after school.
-
-Claude broke it into shots and sent them to Higgsfield HappyWan through the Higgsfield MCP. this is what came back 
-
-please watch until the purple blast!!!!
 ```
 
 ### Retro nineties OVA high-speed battle anime
@@ -580,6 +576,28 @@ ENVIRONMENT: Maintain the exact garage layout, yellow SUV, cracked windshield, m
 CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated close-ups and consistent 180-degree screen direction. Original intense Hollywood orchestral-electronic soundtrack with synchronized engines, tire screeches, footsteps, gunfire, impacts, debris, reload sounds and door movement.
 
 FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.
+```
+
+### One-Take Dance Performance in an Industrial Gym
+
+[@woleswoosh](https://x.com/woleswoosh/status/2130253117065494693) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130253117065494693/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130253117065494693?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Lol not perfect but @HappyWanAI  still nailed it. 
+
+Prompt:
+
+generate: Generate a high-intensity, continuous one-take (oner) dance performance featuring multiple dancers in a gritty, industrial gym. The cinematography utilizes a "push-pull" kinetic camera. Each person has quick showoff dance with their unique dance style. 
+
+Dancers: (please extract characther from here: https://studio.taruma.my.id/?tab=roster) as Character and upload it on the platform
+
+Avoid generic dance movements; aim for a grand spectacle with the camera orbiting each character.
+
+Make sure each dancer has a unique wardrobe that differs from the image reference. Avoid generic camera movements and repeated angles.
+
+Avoid duplicated cast members and glitchy movements. Ensure match-on-action transitions and steady eyeline alignment across opposing character setups.
+
+#HappyWan
 ```
 
 ### Alexander the Great vs Genghis Khan

@@ -2,14 +2,14 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 42 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
+共 43 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。这个合集里常常只是部分提示词：有几位作者只发开头几行、把全文放在回复里，也有人描述的是工作流而不是提示词本身。请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [短片](#short-film) (9)
+- [短片](#short-film) (10)
 - [音乐视频](#music-video) (2)
-- [动画](#anime) (4)
-- [动作](#action) (6)
+- [动画](#anime) (3)
+- [动作](#action) (7)
 - [广告](#ad) (2)
 - [测试对比](#comparison) (6)
 - [模型展示](#showcase) (13)
@@ -251,6 +251,14 @@ A Christmas in New York, made with Higgsfield HappyWan.🎄💋
 Every prompt is under the post. Copy it, swap the heroine, post yours before Christmas 👇
 ```
 
+### 使用Happywan制作的短片
+
+[@Uncanny_Harry](https://x.com/Uncanny_Harry/status/2130298215920542152) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130298215920542152/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130298215920542152?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Happywan is here (aka Black Falcon) and it's a fantastic new model with incredible prompt adherence, image quality, Omni mode with 70 references and 45 second generations. I got early access to it and made this short with 2 prompts each run twice then edited together. Prompts in the replies! 👇http://happywan.com/
+```
+
 <a id="music-video"></a>
 
 ## 音乐视频
@@ -317,18 +325,6 @@ A Dark Lord lands in a quiet neighborhood and meets the one person he can't beat
 Hand-drawn anime comedy made with HappyWan
 
 Prompt in the reply
-```
-
-### 放学后的动漫打斗场景
-
-[@charlenehtz](https://x.com/charlenehtz/status/2130112225398378973) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130112225398378973/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130112225398378973?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-I typed one sentence: anime fight after school.
-
-Claude broke it into shots and sent them to Higgsfield HappyWan through the Higgsfield MCP. this is what came back 
-
-please watch until the purple blast!!!!
 ```
 
 ### 90年代OVA风格高速对决动画
@@ -580,6 +576,28 @@ ENVIRONMENT: Maintain the exact garage layout, yellow SUV, cracked windshield, m
 CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated close-ups and consistent 180-degree screen direction. Original intense Hollywood orchestral-electronic soundtrack with synchronized engines, tire screeches, footsteps, gunfire, impacts, debris, reload sounds and door movement.
 
 FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.
+```
+
+### 工业风健身房一镜到底群舞
+
+[@woleswoosh](https://x.com/woleswoosh/status/2130253117065494693) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130253117065494693/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130253117065494693?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Lol not perfect but @HappyWanAI  still nailed it. 
+
+Prompt:
+
+generate: Generate a high-intensity, continuous one-take (oner) dance performance featuring multiple dancers in a gritty, industrial gym. The cinematography utilizes a "push-pull" kinetic camera. Each person has quick showoff dance with their unique dance style. 
+
+Dancers: (please extract characther from here: https://studio.taruma.my.id/?tab=roster) as Character and upload it on the platform
+
+Avoid generic dance movements; aim for a grand spectacle with the camera orbiting each character.
+
+Make sure each dancer has a unique wardrobe that differs from the image reference. Avoid generic camera movements and repeated angles.
+
+Avoid duplicated cast members and glitchy movements. Ensure match-on-action transitions and steady eyeline alignment across opposing character setups.
+
+#HappyWan
 ```
 
 ### 亚历山大大帝对决成吉思汗
