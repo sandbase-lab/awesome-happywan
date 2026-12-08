@@ -2,15 +2,15 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-46 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
+49 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. On this collection that is often a partial prompt: several creators post the opening lines and put the rest in a reply, and some describe the workflow instead of pasting it. Open the post on X to read the thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (11)
+- [Short films](#short-film) (13)
 - [Music videos](#music-video) (2)
 - [Anime](#anime) (4)
 - [Action](#action) (5)
-- [Ads](#ad) (2)
+- [Ads](#ad) (3)
 - [Tests & comparisons](#comparison) (6)
 - [Model showcases](#showcase) (16)
 
@@ -287,6 +287,30 @@ Every prompt is under the post. Copy it, swap the heroine, post yours before Chr
 
 ```text
 Happywan is here (aka Black Falcon) and it's a fantastic new model with incredible prompt adherence, image quality, Omni mode with 70 references and 45 second generations. I got early access to it and made this short with 2 prompts each run twice then edited together. Prompts in the replies! 👇http://happywan.com/
+```
+
+### Clay kitten takes on a teapot dragon
+
+[@azed_ai](https://x.com/azed_ai/status/2130346197374390425) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130346197374390425/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130346197374390425?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+A tiny clay kitten in a thimble helmet takes on a teapot dragon
+
+Stop-motion claymation made with HappyWan, fingerprints and frame stutter included
+
+Prompt in the reply
+```
+
+### Santa riding a scooter through town
+
+[@claire44](https://x.com/claire44/status/2130350459722616968) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130350459722616968/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130350459722616968?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Santa lost his sleigh, found a scooter, and now the whole town is in on it.
+Bad Santa, good vibes only.
+
+Created with HappyWan on @Flovaai
+Prompt 👇
 ```
 
 <a id="music-video"></a>
@@ -663,6 +687,42 @@ I made this full ad from a single prompt:
 Prompt + setup below 👇🏼
 ```
 
+### AI generated podcast studio and host workflow
+
+[@simonecanciello](https://x.com/simonecanciello/status/2130320536743845889) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130320536743845889/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130320536743845889?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+happywan 100% cracked AI podcasts.
+
+this video costs just $2 on arcads & you can use this format for ads.
+
+here’s a free workflow for you:
+
+1. download viral podcast clips
+
+2. generate your own background:
+
+“Generate a photorealistic podcast studio background inspired by the reference image. Use the reference for the overall aesthetic, atmosphere, camera angle and lighting only. Create an entirely new interior with unique furniture, decorations, microphones and environmental details based on the following theme: [INSERT YOUR PODCAST NICHE OR DESIRED AESTHETIC].
+Natural lighting, realistic textures, authentic depth of field. No people, no text, no watermarks.”
+
+3. generate your character sheets:
+
+“Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + super close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details from the reference. Clean gray background, consistent and natural lighting.”
+
+4. upload all your references to arcads & use happywan with this prompt:
+
+“Create a hyper-realistic podcast clip using three references:
+- Use the viral podcast clip strictly as a reference for facial expressions, body language, hand gestures, eye movements, camera angles, framing, camera cuts and natural conversational rhythm.
+- Use the character sheet as the exclusive reference for the person's identity. Strictly preserve 100% of their face, hair, body and clothing.
+- Use the background image as the exclusive reference for the podcast environment, furniture, lighting and microphone setup. Maintain spatial consistency across all camera angles.
+Dialogue: {INSERT YOUR SCRIPT HERE}
+Reproduce the natural delivery, subtle micro-expressions, realistic blinking, breathing and spontaneous reactions of an authentic podcast conversation. Ensure accurate lip-sync, natural voice inflections and realistic close-mic audio with subtle room ambience.
+Preserve the camera movement, editing rhythm and shot composition of the viral reference without copying its original characters, dialogue or environment.
+Photorealistic skin texture, cinematic depth of field, physically accurate lighting. No artificial facial smoothing, exaggerated gestures, robotic speech, subtitles or watermarks.”
+
+you’re welcome.
+```
+
 <a id="comparison"></a>
 
 ## Tests & comparisons
@@ -1037,5 +1097,5 @@ Prompt below:
 ```text
 Pushing boundaries of @higgsfield Happywan
 
-Prompt and assets⬇️
+Prompt and assets⬇️ https://x.com/D_studioproject/status/2130327531727560817/video/1
 ```

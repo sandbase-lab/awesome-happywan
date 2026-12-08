@@ -2,15 +2,15 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 46 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
+共 49 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。这个合集里常常只是部分提示词：有几位作者只发开头几行、把全文放在回复里，也有人描述的是工作流而不是提示词本身。请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [短片](#short-film) (11)
+- [短片](#short-film) (13)
 - [音乐视频](#music-video) (2)
 - [动画](#anime) (4)
 - [动作](#action) (5)
-- [广告](#ad) (2)
+- [广告](#ad) (3)
 - [测试对比](#comparison) (6)
 - [模型展示](#showcase) (16)
 
@@ -287,6 +287,30 @@ Every prompt is under the post. Copy it, swap the heroine, post yours before Chr
 
 ```text
 Happywan is here (aka Black Falcon) and it's a fantastic new model with incredible prompt adherence, image quality, Omni mode with 70 references and 45 second generations. I got early access to it and made this short with 2 prompts each run twice then edited together. Prompts in the replies! 👇http://happywan.com/
+```
+
+### 黏土小猫大战茶壶巨龙定格动画
+
+[@azed_ai](https://x.com/azed_ai/status/2130346197374390425) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130346197374390425/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130346197374390425?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+A tiny clay kitten in a thimble helmet takes on a teapot dragon
+
+Stop-motion claymation made with HappyWan, fingerprints and frame stutter included
+
+Prompt in the reply
+```
+
+### 圣诞老人骑滑板车穿行小镇
+
+[@claire44](https://x.com/claire44/status/2130350459722616968) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130350459722616968/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130350459722616968?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Santa lost his sleigh, found a scooter, and now the whole town is in on it.
+Bad Santa, good vibes only.
+
+Created with HappyWan on @Flovaai
+Prompt 👇
 ```
 
 <a id="music-video"></a>
@@ -663,6 +687,42 @@ I made this full ad from a single prompt:
 Prompt + setup below 👇🏼
 ```
 
+### AI生成播客演播室与广告工作流
+
+[@simonecanciello](https://x.com/simonecanciello/status/2130320536743845889) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130320536743845889/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130320536743845889?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+happywan 100% cracked AI podcasts.
+
+this video costs just $2 on arcads & you can use this format for ads.
+
+here’s a free workflow for you:
+
+1. download viral podcast clips
+
+2. generate your own background:
+
+“Generate a photorealistic podcast studio background inspired by the reference image. Use the reference for the overall aesthetic, atmosphere, camera angle and lighting only. Create an entirely new interior with unique furniture, decorations, microphones and environmental details based on the following theme: [INSERT YOUR PODCAST NICHE OR DESIRED AESTHETIC].
+Natural lighting, realistic textures, authentic depth of field. No people, no text, no watermarks.”
+
+3. generate your character sheets:
+
+“Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + super close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details from the reference. Clean gray background, consistent and natural lighting.”
+
+4. upload all your references to arcads & use happywan with this prompt:
+
+“Create a hyper-realistic podcast clip using three references:
+- Use the viral podcast clip strictly as a reference for facial expressions, body language, hand gestures, eye movements, camera angles, framing, camera cuts and natural conversational rhythm.
+- Use the character sheet as the exclusive reference for the person's identity. Strictly preserve 100% of their face, hair, body and clothing.
+- Use the background image as the exclusive reference for the podcast environment, furniture, lighting and microphone setup. Maintain spatial consistency across all camera angles.
+Dialogue: {INSERT YOUR SCRIPT HERE}
+Reproduce the natural delivery, subtle micro-expressions, realistic blinking, breathing and spontaneous reactions of an authentic podcast conversation. Ensure accurate lip-sync, natural voice inflections and realistic close-mic audio with subtle room ambience.
+Preserve the camera movement, editing rhythm and shot composition of the viral reference without copying its original characters, dialogue or environment.
+Photorealistic skin texture, cinematic depth of field, physically accurate lighting. No artificial facial smoothing, exaggerated gestures, robotic speech, subtitles or watermarks.”
+
+you’re welcome.
+```
+
 <a id="comparison"></a>
 
 ## 测试对比
@@ -1037,5 +1097,5 @@ Prompt below:
 ```text
 Pushing boundaries of @higgsfield Happywan
 
-Prompt and assets⬇️
+Prompt and assets⬇️ https://x.com/D_studioproject/status/2130327531727560817/video/1
 ```
