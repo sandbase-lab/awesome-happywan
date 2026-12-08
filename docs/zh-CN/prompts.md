@@ -2,17 +2,17 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 28 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
+共 39 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。这个合集里常常只是部分提示词：有几位作者只发开头几行、把全文放在回复里，也有人描述的是工作流而不是提示词本身。请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [短片](#short-film) (8)
+- [短片](#short-film) (10)
 - [音乐视频](#music-video) (2)
-- [动画](#anime) (2)
-- [动作](#action) (3)
+- [动画](#anime) (4)
+- [动作](#action) (5)
 - [广告](#ad) (2)
 - [测试对比](#comparison) (5)
-- [模型展示](#showcase) (6)
+- [模型展示](#showcase) (11)
 
 <a id="short-film"></a>
 
@@ -50,102 +50,6 @@ Try it now: https://bit.ly/4jzTNIK
 Prompt: https://bit.ly/3WeApJN
 
 #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner
-```
-
-### 欧洲古典戏剧风格的一镜到底长镜头
-
-[@Arvin010717](https://x.com/Arvin010717/status/2130017252460339235) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130017252460339235/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130017252460339235?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-A 45-second continuous one-take journey. Pure motion, zero cuts. 🎥
-
-Powered by Higgsfield HappyWan + Higgsfield MCP
-
-Video Prompts：
-
-[STYLE LOCK]
-① Cinematic live-action Western European prestige drama, 35mm film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
-② Grounded high-budget European architectural realism, weathered Tuscan limestone masonry, carved dark walnut doors, warm ochre lime-plaster walls, sheer cream linen cloths, antique framed canvases, tactile suede, linen, silk, and tailored wool garments, natural matte pore-level skin texture.
-③ Warm golden morning sunlight balanced against cool shaded limestone foyers and rich olive-ochre interior tones, subtle Kodak Vision3 250D film grain, organic photographic highlight roll-off.
-④ Single uninterrupted fluid Steadicam continuous camera movement for the entire 45 seconds weaving smoothly from courtyard through doorway and stone pillar into the grand hall, strictly zero hard cuts, zero jump cuts, zero dissolves, authentic physical momentum.
-⑤ Lighting Authority: Match the exact golden early-morning outdoor sunlight, cool shaded travertine foyer transition, and warm sun-drenched arched-window interior lighting of @[图片 3](image_3) throughout the entire 45-second continuous take. Warm low-angle golden morning sun filters across the courtyard linen cloths and onto the shoulders and hair of 朱利安; as the camera glides through the carved dark walnut doorway into the vaulted foyer, natural soft architectural daylight transitions smoothly into deeper warm-cool contrast; once past the limestone pillar into the restoration hall, bright warm golden morning light pours obliquely through the tall open arched French windows, carving crisp warm rim highlights along the auburn bun and oat-camel blazer of 索菲亚 and soft atmospheric depth across the oak table and dust motes. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the parchment letter strictly using the villa's authentic morning daylight.
-⑥ Realistic Western adult actor facial bone structures and nuanced restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.
-⑦ Authentic physical weight on billowing linen fabric, heavy walnut door swing, brass coffee tray balance, foreground passersby parallax, and crisp breaking of a red wax seal.
-⑧ Dialogue delivered in crisp, refined natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting through eyes, brow, and subtle posture shifts.
-[参考图锚定]
-- @[图片 3](image_3)：托斯卡纳石砌庭院、雕花深胡桃木大门、拱顶洞石门厅、粗大石灰岩立柱、阳光书画修复大厅、老橡木修复桌、古典油画与敞开拱形木窗的连贯建筑结构与晨光色温权威参考（仅锁定建筑材质与光色，camera angle defined by the shot text only）。
-- @[图片 1](image_1)：欧美男古画修复师朱利安（36岁）的面部身份、深棕微卷短发、浅淡短胡茬、琥珀褐眼眸、米白亚麻挽袖衬衫、焦糖棕麂皮马甲、深卡其西裤、左腕皮带表与深棕牛津靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按托斯卡纳庄园晨光环境重新受光，camera angle defined by the shot text only）。
-- @[图片 2](image_2)：欧美女拍卖总监索菲亚（39岁）的面部身份、栗红棕微卷低盘发、耳际细碎发丝、翠绿眼眸、酒红真丝立领衬衣、暖燕麦驼色细格纹西装外套、高腰深咖西裤与深棕皮靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按托斯卡纳庄园晨光环境重新受光，camera angle defined by the shot text only）。
-- @[图片 4](image_4)：带醒目深朱红圆型火漆印章的米黄羊皮纸折叠密信与复古拉丝黄铜长柄放大镜的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。
-[GEO场景地板锁]
-- 整条 45 秒视频严格发生在同一座由东向西连贯相通的托斯卡纳复古石砌庄园内：东侧室外为晾挂着奶白亚麻长布与橄榄树的青石板庭院，向西经两级石阶与一扇厚重的雕花深胡桃木大门进入拱顶洞石门厅，门厅西侧经一根粗粝石灰岩大石柱拱门直通宽阔高挑的阳光修复大厅（中央摆放长条老橡木桌与大幅未装框油画），大厅最西侧是一排敞开的高大拱形木窗与随晨风轻拂的米白半透明窗纱，窗外可见柏树碎石车道。
-[空间与站位声明]
-- 动线与镜头接力关系：0.0s–13.8s 摄影机跟随朱利安由东侧庭院步入拱顶门厅；13.8s–18.5s 摄影机丝滑接力改跟身穿深藏青马甲、手端黄铜咖啡壶与白瓷杯托盘的年长欧美男管家穿行门厅并紧贴石灰岩大石柱横扫进入阳光修复大厅；18.5s–27.5s 摄影机揭示大厅橡木桌旁的索菲亚并随她绕桌迎向石拱门；27.5s–45.0s 索菲亚与自拱门赶来的朱利安汇聚并行至敞开拱形木窗旁，汇聚后索菲亚恒定位于画左、朱利安恒定位于画右。
-- 前景实体遮挡与穿行人物清单：0.0s–1.8s 庭院前景飘动的奶白亚麻布遮挡滑出；5.0s–5.8s 1 名穿浅卡其工装、怀抱翠绿橄榄枝的园丁自右向左近距横穿前景；9.0s–10.6s 厚重深胡桃木门框暗壁掠过左半屏；16.8s–17.6s 粗粝石灰岩大石柱近距横扫全屏完成门厅至大厅无缝过渡；21.5s–23.2s 2 名穿深灰帆布围裙的工作人员抬着包布木框油画自左向右横穿前景；38.0s–45.0s 窗边半透明米白窗纱轻拂画左前景。
-- 核心道具连续轨迹：0.0s–30.0s 朱红火漆羊皮密信稳握于朱利安左手（29.5s 换右手递出），30.0s–33…
-```
-
-### 爵士酒廊电影感一镜到底
-
-[@Arvin010717](https://x.com/Arvin010717/status/2130023143310020615) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130023143310020615/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130023143310020615?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-45-second unbroken one-take sequence. Cinematic motion and lighting crafted with Higgsfield HappyWan.
-
- prompt👇
-
-[STYLE LOCK]
-① Cinematic live-action European luxury jazz-lounge thriller, 35mm anamorphic Hollywood film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
-② Grounded ultra-high-budget Art-Deco architectural realism, fluted brushed-brass columns, ornate geometric railings, tiered crystal chandeliers, dark walnut and polished emerald-green marble surfaces, rich silk, velvet, and tuxedo fabrics, natural matte pore-level skin texture.
-③ Rich nocturnal warm-gold tungsten and deep emerald-teal nocturnal color palette, subtle Kodak Vision3 500T film grain, lush filmic contrast with clean highlights.
-④ Single uninterrupted fluid crane-to-Steadicam continuous camera movement for the entire 45 seconds gliding along the upper mezzanine, plunging vertically past railings and chandelier down into the crowded hall, weaving past guests and waiters, and surging through a parting crowd gap to the bar, strictly zero hard cuts, zero jump cuts, zero dissolves.
-⑤ Lighting Authority: Match the exact nocturnal Art-Deco illumination, color temperature, and warm-cool atmosphere of @场景_欧陆鎏金双层爵士酒廊_空镜.jpg throughout the entire 45-second continuous take. Warm golden practical light from the mezzanine sconces and central tiered crystal chandelier sculpts the platinum-blonde hair and flowing ivory-white silk gown of 维多利亚 against the dark-suited escort on the upper balcony; as the camera plunges downward into the bustling main lounge, rich warm chandelier spill blends with cool deep emerald-teal shadows across tuxedoed guests; at the rear curved cocktail bar, warm amber backlight from the illuminated liquor shelves creates a crisp golden rim highlight along the wavy dark brown hair, jawline, and deep caramel velvet shoulders of 丹尼尔. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the bar props strictly using the jazz lounge's practical nocturnal lighting.
-⑥ Realistic Western adult actor facial bone structures and sharp restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.
-⑦ Authentic physical gravity on crane descent, flowing silk cape motion, bustling gala passersby parallax, smooth whiskey glass set-down, and crisp card slide across polished marble.
-⑧ Dialogue delivered in poised, grounded natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting solely through eyes, brow, and composed posture.
-[参考图锚定]
-- @[图片 1](image_1) ：欧陆复古 Art-Deco 双层挑高爵士酒廊的二楼拉丝铜柱回廊、雕花铜栏杆、多层水晶吊灯、一楼下沉爵士舞台与远端翡翠大理石背光吧台的建筑结构与夜间冷暖光色权威参考（仅锁定建筑空间与光色，camera angle defined by the shot text only）。
-- @[图片 3](image_3)：欧美铂金金发女掌舵人维多利亚（38岁）的面部身份、复古侧分波浪铂金低盘发、灰蓝眼眸、象牙白垂坠真丝长礼服与同色长披肩、左腕祖母绿宽镯与象牙白高跟鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。
-- @[图片 2](image_2)：欧美男对家丹尼尔（41岁）的面部身份、微卷深棕背头、克制短胡茬、灰绿眼眸、深焦糖棕丝绒单排扣晚礼西装、敞领黑色真丝衬衫、炭黑西裤与左腕精钢表外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。
-- @[图片 4](image_4)：吧台桌面哑光黑金属镶暗红烫金徽章贵宾黑卡与厚底棱面水晶威士忌低球杯（内含单块方冰与琥珀酒液）的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按酒廊实景环境受光，camera angle defined by the shot text only）。
-[GEO场景地板锁]
-- 整条 45 秒视频严格发生在同一座双层挑高的欧陆复古 Art-Deco 鎏金爵士酒廊内：上方北侧为带拉丝黄铜圆柱与几何雕花铜栏杆的二楼环绕回廊（尽头通向私人包厢拱门），中央挑空处垂挂多层暖金水晶大吊灯，下方一楼宽阔大厅中央设有低矮圆形爵士乐队演奏台（三名黑西装乐手演奏萨克斯、低音提琴与鼓刷），周围满布穿深黑晚礼服与深绿丝绒长裙的交谈宾客，大厅南端是一张长条弧形翡翠大理石吧台，吧台后方是高耸的玻璃酒架。
-[空间与站位声明]
-- 立体双层动线与接力关系：0.0s–9.5s 维多利亚居中（象牙白长礼服在深色人群中醒目凸显），前方由一名穿黑领结燕尾服的酒廊领班经理引导、后方紧随两名穿笔挺黑西装的随行，沿二楼回廊自左向右优雅前行；9.5s–18.5s 维多利亚一行拐入二楼右上角包厢门，摄影机脱离二楼沿垂直弧线越过铜栏杆、斜擦水晶吊灯俯冲降落至一楼人眼高度；18.5s–27.5s 领班经理自弧形楼梯疾步走下穿过一楼热闹人群向右赶向吧台方向，摄影机横移跟拍经理穿梭宾客；27.5s–45.0s 领班离画后，前景宾客向两侧微让出一条笔直缝隙，摄影机笔直高速前推直抵弧形翡翠大理石吧台右侧，锁定斜坐于高脚凳、面朝大厅一侧的丹尼尔。
-- 六重前景实体遮挡与穿行人物清单：0.0s–1.4s 二楼近距拉丝黄铜圆柱遮挡滑出；3.0s–9.0s 连续三根拉丝黄铜竖柱与雕花铜栏杆在前景有节奏横掠；11.5s–14.0s 多层水晶吊灯璀璨边缘自前景斜擦掠过；20.5s–21.4s 1 名高举银托盘满载香槟杯的黑马甲侍者自右向左近距横穿前景；24.0s–25.2s 1…
-```
-
-### 繁忙厨房的一镜到底长镜头
-
-[@Arvin010717](https://x.com/Arvin010717/status/2130027389757661381) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130027389757661381/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130027389757661381?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-38 seconds in the heat of a busy kitchen—zero cuts. Steam, motion, and warm cinematic lighting captured in one continuous take with Higgsfield HappyWan.
-
-prompt!⬇️
-
-[STYLE LOCK]
-① Cinematic live-action European sunlit espionage drama, 35mm anamorphic film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
-② Grounded vibrant Mediterranean architectural realism, hand-painted Portuguese blue-and-white azulejo tiles, weathered copper cookware, translucent amber beaded doorway curtain, red-and-white checkered bistro linens, warm limestone street columns, tactile washed linen, canvas, terracotta cotton, and vintage leather textures, natural matte pore-level skin texture.
-③ Warm golden Mediterranean afternoon sunlight contrasting cool shaded tiled bistro interiors and crisp cobalt-blue tile accents, subtle Kodak Vision3 250D film grain, organic photographic contrast.
-④ Single uninterrupted nimble Steadicam continuous camera movement for the entire 38 seconds weaving smoothly from bustling kitchen through beaded curtain, crowded round tables, green wooden doors, and sunlit street colonnade, strictly zero hard cuts, zero jump cuts, zero dissolves.
-⑤ Lighting Authority: Match the exact warm golden Lisbon afternoon sunlight, cozy shaded tiled dining room daylight, and bright sunlit stone arcade transition of @场景_里斯本花砖餐馆至拱廊露台_空镜.jpg throughout the entire 38-second continuous take. Warm kitchen tungsten accents blend smoothly with bright natural daylight pouring through the open forest-green French doors onto the blue-and-white azulejo tiles and dining tables; warm afternoon Mediterranean sun highlights the wavy dark hair and navy linen sleeves of 马泰奥 and catches the bright warm terracotta-orange jacket and dark brown bob hair of 卡米尔 as she steps out into the sunlit limestone arcade. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters, the kraft paper pouch, and the caramel leather satchel strictly using the bistro and sunlit Lisbon street ambient daylight.
-⑥ Realistic Western European adult actor facial bone structures and sharp effortless micro-expressions, zero plastic smoothing, zero artificial beauty filter.
-⑦ Authentic physical motion on swaying beaded doorway strands, rising kitchen steam, diners passing bottles, smooth covert pouch slip into leather bag, and vintage yellow streetcar rolling past in the background.
-⑧ Dialogue delivered in relaxed, witty natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting through subtle eye contact and composed expression.
-
-[参考图锚定]
-- @场景_里斯本花砖餐馆至拱廊露台_空镜.jpg：里斯本复古小酒馆温暖后厨、半透明琥珀串珠门帘、青白花砖圆桌大堂、墨绿木框落地大门与室外阳光石灰岩石柱老街拱廊的连贯建筑结构与地中海午后光色权威参考（仅锁定建筑与环境光色，camera angle defined by the shot text only）。
-- @角色_男主厨马泰奥_三视图.jpg：南欧男主厨马泰奥（42岁）的面部身份、带银丝深黑短卷发、短胡须、深棕眼眸、敞领挽袖深藏青麻布衬衫、深橄榄绿帆布半身厨师围裙、深灰长裤与棕色工装短靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按里斯本餐馆实景环境重新受光，camera angle defined by the shot text only）。
-- @角色_女信使卡米尔_三视图.jpg：法裔南欧女信使卡米尔（32岁）的面部身份、齐颌深褐微卷波波短发、深褐眼眸、暖陶土橙短款工装帆布夹克、米白细罗纹背心、领口玳瑁框太阳镜、浅水洗直筒牛仔裤与复古白板鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按里斯本餐馆与阳光老街环境重新受光，camera angle defined by the shot text only）。
-- @道具_牛皮纸暗袋与焦糖邮差包_设定图.jpg：麻绳绕扣的复古厚牛皮纸折叠小暗袋与卡米尔斜挎的做旧焦糖棕植鞣皮小号邮差包外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。
-
-[GEO场景地板锁]
-- 整条 38 秒视频严格发生在同一座由内向外贯通相连的里斯本老街复古小酒馆及其门前石柱拱廊：最内侧为挂着铜锅与蒸腾白雾的狭窄后厨，穿过挂有半透明复古琥珀色串珠门帘的拱门进入贴满青白葡式花砖、密布红白格桌布圆木桌的热闹餐馆大堂，穿过敞开的墨绿木框落地大门直达门外阳光充沛的浅黄石灰岩石柱老街拱廊与墨绿铁艺露台咖啡座，远方为斜坡青石板老街与驶过的明黄色复古电车。
-
-[空间与站位声明]
-- 动线与镜头接力关系：0.0s–13.8s 摄影机紧随马泰奥由狭窄后厨拨帘步入热闹圆桌大堂完成上菜与藏袋；13.8s–14.6s 借穿白衬衫高举红酒托盘的男侍者近距横穿全前景完成无缝镜头接力，切由卡米尔接管镜头焦点；14.6s–31.0s 摄影机紧随暖陶土橙短夹克的卡米尔穿行圆桌顺手取袋装包、迈出墨绿木门混入拉行李游客群并骤然向左穿石灰岩石柱脱队；31.0s–38.0s 卡米尔停步于阳光石柱露台铁艺桌旁（前景），马泰奥恰立于后景餐馆敞开拱门边端着浓缩咖啡杯，两人隔柱遥相对视。
-- 七重前景实体遮挡与穿行人物清单：1.0s–1.8s 1 名穿白围裙端盘的年轻帮厨自右向左横穿后厨前景；4.5s–6.0s 挂在拱门的半透明琥珀色串珠门帘随手拨动近距拂过镜头；9.2s–10.6s 邻桌食客互相递过橄榄油瓶与红酒杯的手臂横掠画面下前景；13.8s–14.6s 1 名穿白衬衫举银托盘红酒杯的男侍者自右向左近距横扫全前景实现主角交接；17.2s–18.0s 1 名起…
 ```
 
 ### 游隼飞越城市的连续场景
@@ -192,6 +96,39 @@ No editing timeline. No complicated production setup. Just an idea turned into a
 What would you create if you could turn one prompt into a 45-second movie?
 ```
 
+### 硬科幻短片07:14
+
+[@Arvin010717](https://x.com/Arvin010717/status/2130062769353633898) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130062769353633898/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130062769353633898?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+"I waited fifty years for 07:14. Don't look back, Ethan." 🕰️
+
+07:14 — A 40s IMAX Hard Sci-Fi Short Film made with Higgsfield HappyWan (@higgsfield ). Two timelines divided by a single pane of frosted glass. Watch the rising anti-gravity dust the exact second the pocket watch locks at 07:14... and gravity finally brings him home.
+Sound ON for the 1.2s dead-silence drop 🎧
+
+Open-sourcing the full 10-shot director prompt & lighting lock workflow below 👇
+
+[STYLE LOCK]
+① Theatrical IMAX Hollywood hard sci-fi emotional short film, 65mm anamorphic film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
+② Grounded monumental brutalist architectural realism, colossal tilted platinum-gold anti-gravity ring megastructure, cold frost-dusted highland rock, brutalist rusted steel and poured concrete observatory, towering black steel-framed frosted glass partition, lush sunlit vintage European botanical conservatory, authentic matte pore-level adult and aged skin textures, patinated brushed brass pocket watch.
+③ Dramatic photographic contrast between cold desolate slate-blue storm exteriors and warm radiant golden late-afternoon conservatory interiors, subtle Kodak Vision3 500T film grain, rich shadow density with crisp highlight roll-off.
+④ Deliberate, commanding cinema camera language mixing monumental wide anamorphic vistas, tactile macro close-ups, heavy physical doorway wipe, and slow emotional push-ins, zero handheld vlog jitter.
+⑤ Lighting Authority: Match the exact cold overcast slate-blue storm daylight and muted platinum-amber megastructure atmosphere of @场景_荒原反重力巨构观测站外景_空镜.jpg for Shots 1–2, and match the exact dual-world lighting contrast of @场景_冷暖时空裂缝玻璃温室_空镜.jpg throughout Shots 3–10. On the left cold concrete observatory side, cool diffuse slate-blue ambient daylight wraps the silver-streaked dark hair and charcoal expedition coat of 伊森; across the frosted glass partition on the right conservatory side, warm golden late-afternoon sunlight pours through green leaves onto the silver-white bun, warm oatmeal hand-knit cardigan, and serene aged face of 克莱拉, casting subtle warm-cool rim highlights onto their palms meeting against the frosted glass. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the antique brass pocket watch strictly using the exterior storm and dual-world conservatory practical daylight.
+⑥ Authentic Western adult actor facial bone structures and Oscar-caliber restrained micro-expressions, zero plastic airbrushed skin, zero artificial beauty filter.
+⑦ Crisp physical gravity dynamics: dust pebbles rising smoothly upward in anti-gravity during Shots 1–7, freezing abruptly at the exact instant the pocket watch locks at 07:14 in Shot 8, and drifting gently downward under real gravity across Shots 8–10; frost melting smoothly into clear water droplets where palms meet on glass.
+⑧ Minimal, deeply intimate natural English dialogue with precise lip synchronization; listener keeps lips naturally closed while reacting through eyes, breath, and a single genuine tear.
+
+[参考图锚定]
+- @场景_荒原反重力巨构观测站外景_空镜.jpg：外景苍茫灰蓝荒原、倾斜悬浮白金色反重力环状巨构与半风化混凝土防风观测站外观及冷调暴风天光权威参考（仅锁定场景与光色，camera angle defined by the shot text only）。
+- @场景_冷暖时空裂缝玻璃温室_空镜.jpg：室内贯通天花深黑钢框霜花透明玻璃隔断、左侧冰冷灰蓝混凝土观测长廊与右侧温暖金色夕阳欧式植物温室双界对撞的建筑结构与冷暖光色权威参考（仅锁定建筑与光色，camera angle defined by the shot text only）。
+- @角色_男探险家伊森_三视图.jpg：欧美星际勘测男主伊森（45岁）的面部身份、两鬓明显染霜的深褐微卷短发、灰蓝眼眸、克制短胡茬、做旧深炭灰防风长风衣配黄铜扣件、深海蓝高领毛衣与磨损工装靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按荒原与双界实景环境重新受光，camera angle defined by the shot text only）。
+- @角色_银发老妇克莱拉_三视图.jpg：欧美银发老妇克莱拉（72岁）的面部身份、优雅松软银白低盘发、温润蓝灰眼眸、真实细腻岁月纹路、暖燕麦米色手织粗针开衫、米白亚麻长裙、平底软皮鞋与左手无名指旧黄铜素圈戒外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按暖金温室实景环境重新受光，camera angle defined by the shot text only）。
+- @道具_0714复古黄铜怀表_设定图.jpg：拉丝磨损复古翻盖黄铜怀表、奶白罗马数字表盘与蓝钢指针精准指向 07:14 的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。
+
+[GEO场景地板锁]
+- 外景（Shots 1–2）位于灰蓝风…
+```
+
 ### HappyWan生成的冬日公交车站短片
 
 [@Takaftxl3](https://x.com/Takaftxl3/status/2130079042770735341) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130079042770735341/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130079042770735341?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
@@ -203,21 +140,139 @@ What would you create if you could turn one prompt into a 45-second movie?
 @renoiseai @renoiseaijp
 ```
 
-### 冰钓者被鱼拉入水底的故事
+### 复古街头浪漫一镜到底长镜头
 
-[@saidstetic](https://x.com/saidstetic/status/2130094098669277649) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130094098669277649/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130094098669277649?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@Arvin010717](https://x.com/Arvin010717/status/2130146636043309088) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130146636043309088/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130146636043309088?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-HE WENT ICE FISHING AND THE FISH HAD OTHER PLANS
+Scene 106A, Take 2—and action! 🎬 From the snap of the clapperboard straight into an unbroken vintage street romance, captured in one seamless take with Higgsfield HappyWan
 
-45 seconds made with HappyWan on Higgsfield:
+prompt! 👇
+[STYLE LOCK]
+TRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm vintage 1950s Technicolor Hollywood cinema film grain, lush tactile backstage set craftsmanship. Lighting Authority: moody blue-amber nocturnal Paris streetlamp soundstage transitioning continuously through heavy red-warning iron soundproof doors into brilliant sunlit golden California studio backlot afternoon, then diving cleanly into velvety cobalt-blue starlit ocean-liner deck spotlights inside Stage Two, authentic classic matte film skin textures.
+[视觉设定锚定]
+- 年轻副导演丹尼（28岁美国白人男性，微乱复古背头，卷袖浅蓝牛津衬衫与深灰背带裤，脖挂秒表，右手紧捏两张粉红色修改剧本纸）
+- 黄金年代女主演伊芙琳（33岁白人女性，波浪金卷发，华贵深酒红丝绒露背晚礼服长裙，戴白色长肘丝手套）
+- 满场活人片场群像：推摄影轨道车的机械师、举长杆话筒录音助理、抬遮旗板技师、加州大道上说笑走过的西部牛仔群演、雪白水手服歌舞片群演、骑三轮单车送胶片铁盒信差，以及二号棚内数十名忙着补妆站位的经典好莱坞剧组人员。
+- 场景：1950年代好莱坞片场，单镜贯通三座迥异世界——一号棚“雨夜巴黎街头”、艳阳加州棕榈树片场大道、二号棚“夜幕大西洋豪华游轮甲板”。
+[空间与站位声明]
+摄影机一镜到底自一号棚场记板划出紧跟丹尼穿行剧组人流，推开厚重隔音铁门跨越阳光大道与年代群演，穿二号棚黑帘步入游轮甲板后丝滑交接给女主演伊芙琳迎向开机刹那。
+CLIP — 好莱坞黄金年代跨棚穿越（44秒｜真·一镜到底，全程单镜零剪辑）
+阶段一（0–9s｜中近景→中景｜28mm斯坦尼康自场记板打板滑出）：前景：虚化黑白经典木质场记板在镜头前咔哒一合迅速抽离画左，两名抬木质遮旗板的片场技师快步横穿前景。焦点：一号棚“雨夜巴黎石板街”布景内细雨刚停，副导演丹尼从打字员手里抓起两张粉红改稿纸转身小跑，绕过拉轨道车的机械师与推咖啡车茶水员，直奔棚角巨型铁皮隔音大门。背景：木支架撑起的巴黎咖啡馆假立面与铁壳碳弧大灯。末态：丹尼双手奋力推开双扇隔音铁门。
+阶段二（9–19s｜中全景｜斯坦尼康穿出铁门踏入灿烂加州阳光大道）：前景：虚化厚重灰色隔音门板擦过两侧，迎面骑三轮单车运胶片铁盒的片场信差铃声叮当横穿前景。焦点：瞬间从暗夜巴黎跨入烈日加州棕榈树露天大道，丹尼高举粉红剧本纸疾走，身边装扮迥异的各路片场群像川流不息——三名穿流苏皮衣提咖啡的西部牛仔群演迎面走过，五名穿雪白海军水手服的歌舞片演员谈笑横穿路口，推满复古礼帽滚架的服装主管紧跟着掠过右侧。背景：刷着“STAGE 2”的米白棚墙与高大加州棕榈树。末态：丹尼闪身钻入二号棚边门与厚黑遮光帘。
+阶段三（19–28s｜中景｜斯坦尼康穿帘闯入二号棚夜幕游轮甲板）：前景：虚化双层厚黑遮光帘被掀开掠过，扛三脚架摄影助理擦肩横穿过去。焦点：踏入全新实景天地——二号棚内搭建着一整艘双层白色大西洋豪华游轮甲板与挂满细密微点装饰的深蓝天幕布景，数十名燕尾服与晚礼服群演正在站位，丹尼低头钻过摇臂吊杆下方，在补妆师与场务缝隙中穿行至甲板栏杆正中。背景：深蓝天幕前白色游轮烟囱与救生艇模型。末态：丹尼微喘停在酒红丝绒礼服女主演伊芙琳身旁。
+阶段四（28–36s｜中近景｜斯坦尼康丝滑交接锁住女主演）：前景：虚化化妆师举粉扑最后轻点伊芙琳肩头迅捷退离画左。焦点：丹尼把两张粉红纸塞进伊芙琳白手套，喘气急促低语："New ending. Two lines." 镜头顺势甩离退入暗处的丹尼，稳稳接力环绕至伊芙琳正斜45度；她垂眸飞速扫完新词，眼底骤聚深情笃定，干脆把纸交回场记，优雅扶住白色游轮木栏杆。背景：摇臂摄影机推近到位，所有场务与技师齐撤甲板边沿。末态：整座沸腾嘈杂的二号大棚骤停一切动作。
+阶段五（36–44s｜近景→缓拉中景｜斯坦尼康稳停捕捉入戏瞬间）：前景：虚化甲板栏杆白漆与深蓝天幕虚化圆斑。焦点：远处传来导演通过铁皮喇叭沉稳洪亮的指令："Quiet on set! Action!" 数十名摄制组成员在一秒内彻底鸦雀无声；就在那片绝对安静里，伊芙琳放松的肩线微沉，眼眶刹那泛起晶莹动人的泪意，缓缓转首望向深蓝布景绘出的浩瀚大海，彻底活成了银幕戏中人。背景：深蓝画布夜空幕布与屏息守在布景边凝视她的整个剧组。末态：单镜平稳定格于电影魔法诞生瞬间。
+[BGM & 声音设计]
+三层截然不同的真实空间声景转场：0–9秒一号棚闷响回声、场记板清脆咔哒与轨道隆隆；9–19秒推铁门瞬间涌入加州午后蝉鸣、单车叮铃与牛仔水手群演热烈笑语；19–28秒穿帘入二号棚立刻转为宽广剧组调度低语与高跟鞋踏木甲板声；28秒副导演喘气递词清晰自然；37秒铁皮喇叭一声"Action!"落定后全棚杂音清空，一缕极其细腻温润的经典黄金年代弦乐独奏悄然浮起托住最后6秒。
+[NEGATIVE]
+cuts, edits, jump cuts, dissolves, modern LED screens, smartphones, cartoon, anime, CGI look, blurry, extra fingers, text, subtitles, watermark, flat artificial lighting, plastic skin.
+```
 
-→ the rod bends, he pulls, the ice gives way
-→ he follows the line to the bottom of the lake
-→ at 0:38 he pulls out a knife like he's got it handled
-→ check who's behind him at 0:42
+### 高级餐厅厨房一镜到底长镜头
 
-Prompt to try in the Higgsfield MCP: "45-second animated short, a fisherman thinks he's winning, twist at the end". Your agent passes it to HappyWan
+[@Arvin010717](https://x.com/Arvin010717/status/2130157716769501263) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130157716769501263/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130157716769501263?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Beneath the hanging copper pans—35 seconds of fine-dining kitchen choreography in one unbroken take. Metallic reflections, steam, and fluid Steadicam motion crafted with Higgsfield HappyWan. 🍳🎬
+
+prompt：
+[STYLE LOCK]
+TRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm cinema film grain, lush tactile culinary steam and brass reflections. Lighting Authority: bright bustling stainless-steel overhead fluorescent kitchen hoods with warm copper pan fire transitioning continuously through swinging mahogany double doors into cozy warm candlelit amber jazz dining room lighting, authentic matte skin texture.
+[视觉设定锚定]
+- 行政主厨马特奥（45岁意裔美国男性，微卷沾汗黑发，卷袖洁白双排扣主厨服与深蓝围裙，右手持细银镊）
+- 传菜侍者里奥（27岁白人男性，整齐棕短发，笔挺白衬衫黑领结与长黑围裙）
+- 挑剔老食评家埃莉诺（67岁白人女性，银白波浪短发，酒红羊绒披肩，戴金丝圆框眼镜，桌摊黑皮笔记本）
+- 满场活人群像：热火朝天的帮厨、端高叠白瓷盘穿行的学徒、小跑传菜员，以及爵士餐厅内四十余名举杯欢谈的盛装百老汇食客与端酒女侍。
+- 场景：曼哈顿老牌法式爵士餐厅蒸汽腾腾的不锈钢铜锅后厨、圆窗双向红木弹簧门、红木烛台爵士主厅。
+[空间与站位声明]
+摄影机一镜到底自铜锅架下穿出锁住主厨马特奥装盘，借敲铜铃无缝交接给传菜侍者里奥，紧跟其踢开双向弹簧门穿行满座主厅至靠窗四号桌老食评家身前。
+CLIP — 纽约百老汇后厨晚高峰传菜（35秒｜真·一镜到底，全程单镜零剪辑）
+阶段一（0–8s｜中近景→中景｜28mm斯坦尼康自悬挂铜锅下方穿出）：前景：虚化亮泽悬挂铜锅自画顶滑离，紧接着端高叠白瓷盘的围裙学徒贴近前景快步横穿遮挡后闪开。焦点：白气缭绕后厨灶台前帮厨高声递锅，主厨马特奥沉着持银镊夹起嫩绿香草叶稳落香煎干贝主菜顶端，左手扣上圆顶亮银菜罩。背景：长排纸质点菜单与来回穿梭的忙碌厨师群。末态：马特奥推银盘到台沿，利落拍响黄铜传菜铃。
+阶段二（8–15s｜中景｜斯坦尼康丝滑接力侍者里奥）：前景：虚化端热汤碗快跑帮厨擦过画右角形成遮挡。焦点：马特奥拍铃高喊："Service! Table four, go!" 镜头保持顺滑推轨无缝接力迈步接盘的里奥；里奥单手高托银罩大盘举至肩侧，脚下生风侧身让过奔跑洗碗工，直奔红木双向弹簧门。背景：热浪翻腾的明亮不锈钢厨房。末态：里奥抬右脚干脆顶开沉重红木弹簧门。
+阶段三（15–22s｜中全景→中景｜斯坦尼康穿门完成明暗世界跨越）：前景：虚化红木弹簧门扇与黄铜圆窗框贴右缘呼啸掠过。焦点：跨出门槛瞬间，沸腾厨房被隔在身后，镜头与里奥步入爵士乐流淌的温暖复古主厅；两名结账晚礼服食客与托香槟杯女侍接连横穿前景，里奥稳托银盘在密集圆桌与人群缝隙间优雅穿行。背景：红木大方柱、暖黄台灯与远处小舞台吹萨克斯的乐手。末态：里奥绕过红木方柱走向靠窗四号圆桌。
+阶段四（22–29s｜中景→中近景｜斯坦尼康绕柱弧形转至桌前）：前景：虚化邻桌举杯谈笑男宾肩背短暂挡过画左。焦点：四号桌旁老食评家埃莉诺正神色冷淡合笔准备写差评；里奥沉稳走到桌侧躬身放下银盘，行云流水垂直揭开亮银圆顶菜罩，浓郁乳白热气袅袅升腾。背景：满座低语欢笑的百老汇盛装宾客。末态：里奥收罩臂弯后退半步平稳等待。
+阶段五（29–35s｜近景｜斯坦尼康缓推捕捉微表情变化）：前景：虚化白瓷盘缘与袅袅热气。焦点：埃莉诺银叉轻切送入口中细品，原本紧皱的眉心一秒后缓缓松展，镜片后严厉眼神悄然浮起真挚暖意，她抬头望向含笑的里奥轻点一下头，重新拔开黑钢笔帽落在纸页上。背景：窗外细雨百老汇剧院街景。末态：单镜稳收于老食评家由严转暖的微笑。
+[BGM & 声音设计]
+前15秒充满后厨交响——平底锅滋滋煎烤、瓷盘清脆叠放、厨师喊声与11秒清亮铜铃及英文喊菜；15秒踢开红木弹簧门合上闷响瞬间将厨房噪音压成远景，温润慵懒的现场萨克斯风与贝斯爵士乐、碰杯与柔和私语自然铺满大厅；26秒银罩揭起轻巧气声后，最后6秒钢琴爵士和弦温暖收束。
+[NEGATIVE]
+cuts, edits, jump cuts, dissolves, cartoon, anime, CGI game look, blurry, deformed hands, extra fingers, text, subtitles, watermark, flat artificial lighting, plastic skin.
+```
+
+### 两名韩国女孩的剧情短片
+
+[@manibuildsAI](https://x.com/manibuildsAI/status/2130167114325713021) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130167114325713021/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130167114325713021?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+This AI video by HappyWan is just masterpiece.
+
+Made on @itsPolloAI 
+
+Prompt - 
+
+[Style]
+HA-EUN (the quiet girl, 24, Korean): her face, hair and figure come from the references. Long, slightly wavy black hair with soft see-through bangs, soft brown eyes, clear natural skin with visible pores, small gold hoop earrings. Her outfit in this film: a loose oversized cream knit cardigan over a plain white T-shirt, a long dark-navy pleated midi skirt, white sneakers. No bag on her body. Calm, withdrawn face. Same face, hair and outfit in every shot.
+
+JI-A (the bully, 23, Korean): long straight light-brown hair, glossy lip tint, smug and confident. Cropped black tweed jacket, white blouse, short beige pleated skirt, black loafers. Same face, hair and outfit in every shot.
+
+JI-A'S TWO FRIENDS: two Korean female students. One has a high ponytail and a beige trench coat; the other has a short bob and a black leather jacket.
+
+Other students: ordinary Korean university students in casual campus clothes.
+
+Lighting: warm, bright midday sunlight through the windows with soft natural contrast. Camera: handheld and natural, with slow push-ins on faces and one slow tracking shot through the frozen cafeteria. Realistic skin texture, no beauty filter.
+
+[Timeline]
+• 0–5s: Wide handheld shot of the busy cafeteria. Ha-eun walks alone down the centre aisle carrying one full steel tray: rice, one bowl of soup, kimchi, steel chopsticks and a spoon. Ji-a and her two friends sit at the end of a table beside the aisle, watching her.
+• 5–10s: As Ha-eun passes, Ji-a reaches out and flips the tray from below. It falls, and rice, soup and kimchi splash across the tiled floor at Ha-eun's feet. The empty tray lands upside down next to the mess and stays there. Ji-a, fake-sweet: "어머, 손이 미끄러졌네." Her friends laugh, and nearby students raise their phones to record.
+• 10–15s: Ji-a pulls a grey cleaning cloth off the table edge and drops it on the floor in front of Ha-eun. Ji-a: "치워. 네가 먹던 거잖아." Ha-eun slowly kneels beside the spilled food and reaches toward the cloth.
+• 15–20s: Close-up of Ha-eun's face as she kneels and looks down. Her hand stops just above the cloth. Her expression shifts from humiliation to complete stillness. Slow push-in. She slowly looks up at Ji-a.
+• 20–24s: Ha-eun stands up and snaps her fingers once. Instantly every person in the cafeteria freezes mid-motion except Ha-eun and Ji-a: a student frozen mid-laugh, a spoonful of soup hanging in the air, a dropped chopstick suspended above a table, phones held up and still, and Ji-a's two friends frozen mid-laugh beside her.
+• 24–31s: Ji-a jumps up from her chair, looks at her frozen friends and waves a hand in front of one friend's face, panicking. Ji-a: "뭐야… 왜 다 멈췄어?" Slow tracking shot as Ji-a backs away down the aisle between the frozen students, with Ha-eun walking calmly after her.
+• 31–37s: Behind Ha-eun, the spilled food rises off the floor as if played in reverse. The rice, soup and kimchi float up and settle back into the tray, which turns upright and floats onto the nearest table, full and clean. Ji-a sees this and stumbles back against a table, terrified. Ji-a: "너… 너 뭐야?"
+• 37–42s: Ha-eun stops one step in front of Ji-a, picks the grey cloth up off the floor and holds it out. Ha-eun, quietly: "치워." Shaking, Ji-a takes the cloth in both hands and sinks to her knees on the clean floor.
+• 42–45s: Ha-eun snaps her fingers again. The whole cafeteria unfreezes at once and noise and motion return. Then everyone stops and stares at Ji-a, kneeling alone in the aisle with the cloth. Ha-eun picks up her full tray from the table and walks away down the aisle. Cut to black.
+```
+
+### 她终于学会骑车的那一天
+
+[@doctorwasif](https://x.com/doctorwasif/status/2130245574150733865) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130245574150733865/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130245574150733865?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+The Day She Finally Learned to Ride🚲
+
+45-second single-generation video created using HappyWan on @openart_ai
+
+Prompt:
+Use image as the main subject. Preserve her exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout.
+
+Scene: Authentic early-2000s Southeast Asian neighborhood. Quiet concrete alley leading to a small dirt-and-grass yard, simple houses, potted plants, rusty old bicycle, parked motorcycles, trees, and overhead cables. Warm late-afternoon light.
+
+Style: Extremely raw handheld early-2000s DV camcorder footage. Gritty home-video realism, shaky camera, accidental framing, autofocus hunting, exposure fluctuations, faded colors, digital noise, compression artifacts. No stabilization, cinematic polish, glamour, or posing.
+
+45-SECOND STORY:
+
+- 0–8s: She nervously tries sitting on the rusty bicycle while her friend holds the seat and encourages her.
+- 8–15s: She starts pedaling awkwardly, wobbling down the alley. Friend runs alongside shouting, "Look ahead, not down!"
+- 15–23s: She loses balance, stops clumsily, then falls harmlessly onto the grass. She bursts out laughing.
+- 23–30s: Friend helps her up. She brushes herself off and says, "Okay, one more time."
+- 30–38s: She tries again. The friend secretly releases the seat. She unknowingly rides independently, then looks back in disbelief.
+- 38–45s: She pedals successfully down the alley, shouting with excitement. A neighbor watches. She brakes clumsily, raises her arms triumphantly, and laughs. Abrupt camcorder-style cut to black.
+
+Audio: Natural neighborhood ambience only: bicycle rattling, footsteps, birds, distant motorcycles, friend laughing and encouraging, nervous laughter, and victory yell. No music.
+
+16:9 widescreen. Maintain consistent character identity and outfit across every shot. No commercial aesthetics or perfect composition.
+```
+
+### 婴儿、袖珍龙与瀑布飞行的单提示词生成
+
+[@Xmbluee](https://x.com/Xmbluee/status/2130251503613129009) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130251503613129009/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130251503613129009?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+45 seconds. one prompt. zero editing.
+
+a baby, a crab, five pocket dragons and a waterfall flight, all in one generation on @HappyWanAI Prime 🐉 
+
+(Prompt below) #HappyWan
 ```
 
 <a id="music-video"></a>
@@ -286,6 +341,62 @@ A Dark Lord lands in a quiet neighborhood and meets the one person he can't beat
 Hand-drawn anime comedy made with HappyWan
 
 Prompt in the reply
+```
+
+### 放学后的动漫打斗场景
+
+[@charlenehtz](https://x.com/charlenehtz/status/2130112225398378973) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130112225398378973/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130112225398378973?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+I typed one sentence: anime fight after school.
+
+Claude broke it into shots and sent them to Higgsfield HappyWan through the Higgsfield MCP. this is what came back 
+
+please watch until the purple blast!!!!
+```
+
+### 90年代OVA风格高速对决动画
+
+[@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc/status/2130194370192454139) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130194370192454139/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130194370192454139?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+HappyWan、CapCutにもきてました！
+
+これは、ウワサにたがわぬアクションの良さですね✨✨
+
+プロンプト: 90s OVA. Ultra-sharp image, CRT quality, phosphor glow. Extremely high-speed battle, peak sakuga, ultra-expensive theatrical anime action, instant explosive start on frame 1. Vivid neon cyan and rainbow light against pure blacks, intense backlighting, razor-sharp silhouettes. 4:3, from the attached first frame.
+
+CHARACTERS (perfect preservation of attached faces, hair, outfits, colors, cel shading; add nothing): stunningly handsome, long elegant limbs, full-body dynamic motion.
+Black-haired youth (right): slim, tall, black hair over one eye, blue gem hair clip, teal eyes, silver-white high-collar long coat, navy vest, white gloves. Acrobatic light-magic fighter, no weapon.
+Tan youth (left): muscular, spiky black hair with gray shaved sides, gold eyes, open short white jacket, bare chest with cyan-lined harness, mechanical gauntlets, cyan leg armor. Lightning fists and kicks.
+
+SETTING: rainy night, colossal iron-and-glass greenhouse, wet floor mirroring every light.
+
+RULES: tan youth left, black-haired youth right, always facing each other. Hits connect for an instant, then they snap apart. Camera never stops; both always move.
+
+0-2.5s: Camera races at floor level beside the tan youth. Cyan lightning aura erupting, he dashes in with a straight punch. The black-haired youth steps in, white-rainbow aura flaring, sweeping his arm to draw a glowing magic circle in the air. Punch hits circle: black-and-white impact frame, cracks of light; both blasted apart, sliding.
+
+2.5-5s: Camera orbits behind the black-haired youth as he spins on his heel, coat flaring, aura blazing, swinging both arms to fire a fan of light arrows. Camera flies with the arrows. The tan youth zigzags through in crackling lightning trails, smashes one with his elbow, charges.
+
+5-9s: Camera low and orbiting, rolling with every spin. Knee strike; the black-haired youth parries with a light-wrapped forearm and spins into a back heel kick trailing light. The tan youth ducks under, and fires a rising hook; the black-haired youth bends back, split-second slow motion as lightning grazes his cheek. He snaps up into a deep stance and blasts both palms forward; white-rainbow explosion launches the tan youth skyward, lightning trailing. Impact frame.
+
+9-12s: Camera rises with the tan youth, counter-rotating as he kicks off an iron beam, all his lightning spiraling into his right fist. Camera dives to the black-haired youth running up a steel pillar and leaping, a huge wing-like magic circle opening behind him, light swirling into his right leg, aura roaring. Eyes lock mid-air; music drops to rain.
+
+12-15s: Camera swings around them in mid-air. Lightning fist dive meets a light-wrapped spinning kick head-on. Successive black-and-white impact frames, expanding shockwave rings, the whole greenhouse shattering, giant shards flying at the camera. Final shot, side view: both land, tan youth left facing right, black-haired youth right facing left, profiles, fighting stances, auras still burning.
+
+AURA NEVER FADES in any second: crackling cyan lightning with white-hot cores and afterimage trails on the tan youth; clear white light with rainbow aurora edge and rising sparkles on the black-haired youth.
+
+SAKUGA: hand-drawn smear frames where the body stretches flat in its own colors, leading edge keeping shape, pure color ribbons at top speed; squash and stretch, elastic perspective, extreme foreshortening, snapping acceleration, directional reversals, afterimages, speed lines, line boil. Every attack: anticipation, contact, follow-through.
+
+MUSIC: instrumental only. Heavy guitar, drums, fast strings; synced impacts.
+
+AVOID: design changes, fading aura, motion blur, blurry footage, dull colors, standing still, one-handed slap, both facing camera, side swap, bodies stuck together, solid weapons, text.
+
+Maximum sakuga, maximum contrast, maximum sparkle.
+
+#capcut生成ai
+
+@capcutapp_jp
 ```
 
 <a id="action"></a>
@@ -405,6 +516,94 @@ A GIANT RED MECH JUST WENT THROUGH A BUS STOP AND THE CAMERA WAS STANDING RIGHT 
 → 0:34 the punch
 
 Made with HappyWan on Higgsfield. With the Higgsfield MCP you can start from a line like "red mech fights a kaiju in the rain, camera on the street" and let your agent take it from there
+```
+
+### 工业风健身房里的高强度一镜到底舞蹈
+
+[@tarumainfo](https://x.com/tarumainfo/status/2130170631257993414) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130170631257993414/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130170631257993414?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Let's dance 💃🧑‍🩰
+
+with HappyWan (720p).
+
+---
+
+Prompt:
+
+Generate a high-intensity, continuous one-take (oner) dance performance featuring multiple dancers in a gritty, industrial gym. The cinematography utilizes a "push-pull" kinetic camera. Each person has quick showoff dance with their unique dance style. 
+
+Dancers: <photo> as Character
+
+Avoid generic dance movements; aim for a grand spectacle with the camera orbiting each character.
+
+Make sure each dancer has a unique wardrobe that differs from the image reference. Avoid generic camera movements and repeated angles.
+
+Avoid duplicated cast members and glitchy movements. Ensure match-on-action transitions and steady eyeline alignment across opposing character setups.
+```
+
+### 地下车库好莱坞动作惊悚电影片段
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2130177214079717744) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130177214079717744/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130177214079717744?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Just tested HappyWan on @openart_ai , and the results are impressive 🔥 
+
+From realistic action choreography to consistent characters and seamless 45-second shots, it feels like directing a mini Hollywood movie 🎥
+
+Prompt : 
+
+YELLOW HAVOC — THE LAST ESCAPE
+
+Create an exactly 45-second, 16:9, ultra-photorealistic Hollywood action-thriller video. Target 60 FPS. One continuous cinematic sequence with internal shot transitions.
+
+REFERENCE LOCKS
+
+- = Male protagonist identity.
+- = Tactical antagonist character sheet.
+= Underground garage environment sheet.
+
+PROTAGONIST: Preserve exact face, hairstyle, beard, skin tone and body proportions from  Outfit: white fitted T-shirt, black sheer floral overshirt, black trousers, black boots, round glasses and office ID lanyard. One black pistol. Never change identity or generate a female character.
+
+ANTAGONISTS: Consistent black-uniformed, helmeted, masked tactical operatives matching their reference sheet.
+
+ENVIRONMENT: Maintain the exact garage layout, yellow SUV, cracked windshield, motorcycles, sedans, grey Chery, matte-grey sports coupe, wooden crates, metal racks, hazard-striped pillars, concrete stairs and green EXIT doors from the environment reference.
+
+45-SECOND TIMELINE — EXACTLY 15 SHOTS:
+
+00–03: Yellow SUV drifts around a pillar, knocking aside two operatives and stopping near motorcycles.
+
+03–06: Male protagonist bursts through the SUV door in a horizontal leap, twists mid-air and fires toward the upper balcony.
+
+06–09: Lands, performs a shoulder roll and slides behind wooden crates as bullets splinter the wood.
+
+09–12: Returns fire from cover; an upper-level operative falls over the balcony railing.
+
+12–15: Second gunman attacks; protagonist performs a complete backward mid-air backflip over the crate, landing at the staircase.
+
+15–18: Masked attacker charges downstairs; protagonist fires upward, dropping him, then moves upstairs.
+
+18–21: Another operative lunges from metal racks; protagonist delivers a powerful side kick, collapsing the shelving.
+
+21–24: Spots and shoots another balcony gunman.
+
+24–27: Drops flat and slides completely underneath a parked sedan.
+
+27–30: Emerges into a seated slide, pivots and takes down two approaching operatives near cars and motorcycles.
+
+30–33: Eliminates a flanking attacker, takes cover behind a hazard-striped pillar and visibly reloads his pistol.
+
+33–36: Shoots an operative hiding behind the matte-grey sports coupe.
+
+36–39: Sprints onto the coupe's hood and launches himself toward the concrete staircase landing.
+
+39–42: Lands, shoots the final operative waiting at the top of the stairs and runs past him.
+
+42–45: Pushes open the double doors beneath the green EXIT sign and escapes.
+
+CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated close-ups and consistent 180-degree screen direction. Original intense Hollywood orchestral-electronic soundtrack with synchronized engines, tire screeches, footsteps, gunfire, impacts, debris, reload sounds and door movement.
+
+FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.
 ```
 
 <a id="ad"></a>
@@ -704,4 +903,61 @@ Higgsfield HappyWanは、細かいプロンプト指示しなくても自由度�
 
 Made in Higgsfield
 ↓Prompt公開中
+```
+
+### HappyWan视频生成测试
+
+[@maxescu](https://x.com/maxescu/status/2130161242795065835) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130161242795065835/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130161242795065835?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+I can't believe how good HappyWan is.
+
+Prompt below:
+```
+
+### 超现实唯美电影感画面
+
+[@zeng_wt](https://x.com/zeng_wt/status/2130169151360508376) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130169151360508376/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130169151360508376?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Hey @fal agent, give me a surreal and beautiful cinematic video with HappyWan Prime.
+
+That is literally the entire prompt I typed. 
+No 200-word prompt engineering formula. 
+No complicated camera parameters.
+
+fal Agent made this for me 💜
+```
+
+### 在Dreamina上测试HappyWan视频模型
+
+[@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2130178714398777491) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130178714398777491/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130178714398777491?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Good morning, everyone! I hope you’re having a great day. I’ve been testing the new HappyWan video model again on Dreamina website, and it looks really good. It’s also cheaper than SD 2.5. You can find the prompt below, btw 😊
+```
+
+### 纯文本提示词生成的水下视频
+
+[@forcemis](https://x.com/forcemis/status/2130226747606229214) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130226747606229214/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130226747606229214?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+this one goes crazy 😭🌊
+
+HappyWan made this underwater video using text-to-video on @GlbGPT
+no reference images, just a text prompt. pretty happy with how it turned out ngl
+
+prompt is down below if you wanna try it yourself 👇 #globalGPT
+```
+
+### 使用HappyWan 1080P生成的视频
+
+[@Diplomeme](https://x.com/Diplomeme/status/2130241264818000122) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130241264818000122/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130241264818000122?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+HappyWan on Higgsfield is a a game changer Model. 
+
+Generated this with HappyWan 1080P on @higgsfield_ai 
+
+Try it with prompt : ⬇️
 ```
