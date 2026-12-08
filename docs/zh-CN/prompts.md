@@ -993,20 +993,6 @@ I can't believe how good HappyWan is.
 Prompt below:
 ```
 
-### 超现实唯美电影感画面
-
-[@zeng_wt](https://x.com/zeng_wt/status/2130169151360508376) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130169151360508376/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130169151360508376?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Hey @fal agent, give me a surreal and beautiful cinematic video with HappyWan Prime.
-
-That is literally the entire prompt I typed. 
-No 200-word prompt engineering formula. 
-No complicated camera parameters.
-
-fal Agent made this for me 💜
-```
-
 ### 在Dreamina上测试HappyWan视频模型
 
 [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2130178714398777491) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130178714398777491/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130178714398777491?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
@@ -1097,5 +1083,17 @@ Prompt below:
 ```text
 Pushing boundaries of @higgsfield Happywan
 
-Prompt and assets⬇️ https://x.com/D_studioproject/status/2130327531727560817/video/1
+Prompt and assets⬇️
+```
+
+### 融合埃舍尔与盗梦空间风格的超现实场景
+
+[@Artedeingenio](https://x.com/Artedeingenio/status/2130370004369768781) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130370004369768781/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130370004369768781?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Imagine Escher meets Inception.
+
+Created with HappyWan and one of my signature Midjourney styles.
+
+Want to create something like this? My subscribers have access to all my prompts.
 ```

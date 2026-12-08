@@ -993,20 +993,6 @@ I can't believe how good HappyWan is.
 Prompt below:
 ```
 
-### A surreal and beautiful cinematic scene
-
-[@zeng_wt](https://x.com/zeng_wt/status/2130169151360508376) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130169151360508376/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130169151360508376?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Hey @fal agent, give me a surreal and beautiful cinematic video with HappyWan Prime.
-
-That is literally the entire prompt I typed. 
-No 200-word prompt engineering formula. 
-No complicated camera parameters.
-
-fal Agent made this for me 💜
-```
-
 ### Testing the HappyWan video model on Dreamina
 
 [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2130178714398777491) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130178714398777491/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130178714398777491?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
@@ -1097,5 +1083,17 @@ Prompt below:
 ```text
 Pushing boundaries of @higgsfield Happywan
 
-Prompt and assets⬇️ https://x.com/D_studioproject/status/2130327531727560817/video/1
+Prompt and assets⬇️
+```
+
+### Surreal world mixing Escher and Inception styles
+
+[@Artedeingenio](https://x.com/Artedeingenio/status/2130370004369768781) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130370004369768781/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130370004369768781?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Imagine Escher meets Inception.
+
+Created with HappyWan and one of my signature Midjourney styles.
+
+Want to create something like this? My subscribers have access to all my prompts.
 ```
