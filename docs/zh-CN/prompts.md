@@ -2,55 +2,21 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 41 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
+共 42 条 HappyWan 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 HappyWan 一键 **复刻**。第一次写 HappyWan 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。这个合集里常常只是部分提示词：有几位作者只发开头几行、把全文放在回复里，也有人描述的是工作流而不是提示词本身。请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [短片](#short-film) (11)
+- [短片](#short-film) (9)
 - [音乐视频](#music-video) (2)
-- [动画](#anime) (5)
-- [动作](#action) (5)
+- [动画](#anime) (4)
+- [动作](#action) (6)
 - [广告](#ad) (2)
-- [测试对比](#comparison) (5)
-- [模型展示](#showcase) (11)
+- [测试对比](#comparison) (6)
+- [模型展示](#showcase) (13)
 
 <a id="short-film"></a>
 
 ## 短片
-
-### 手持空枪的女子随后醒来
-
-[@heydin_ai](https://x.com/heydin_ai/status/2129988601031368956) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2129988601031368956/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2129988601031368956?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Four shots. One empty pistol. One take.
-Then she wakes up.
-
-Made with Seedance 2.5 on @dreamina_ai  Canvas.
-The Happywan and Pixverse video models are launching on Dreamina soon.
-
-Try it now: https://bit.ly/4jzTNIK 
-Prompt: https://bit.ly/3WeApJN
-
-#DreaminaCPP #DreaminaCanvas #Dreamina #DreaminaPartner
-```
-
-### 在Dreamina Canvas上制作30秒短片Nightmare
-
-[@heydin_ai](https://x.com/heydin_ai/status/2129991398774714376) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2129991398774714376/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2129991398774714376?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-How I made NIGHTMARE: one 30-second take on @dreamina_ai  Canvas, built from four images and one prompt written second by second.
-
-CapCut member? Dreamina has a thank-you gift waiting for you. Watch till the end to see how to claim it.
-
-The Happywan and Pixverse video models are launching on Dreamina soon.
-
-Try it now: https://bit.ly/4jzTNIK
-Prompt: https://bit.ly/3WeApJN
-
-#Dreamina #DreaminaCanvas #Seedance #DreaminaPartner
-```
 
 ### 游隼飞越城市的连续场景
 
@@ -365,20 +331,6 @@ Claude broke it into shots and sent them to Higgsfield HappyWan through the Higg
 please watch until the purple blast!!!!
 ```
 
-### 二次元动漫风格烹饪蒜油意面
-
-[@YaReYaRu30Life](https://x.com/YaReYaRu30Life/status/2130185502150345202) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130185502150345202/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130185502150345202?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Higgsfield HappyWan
-Anime Cooking
-「ペペロンチーノ」
-
-指定:2Dアニメ（透明感セル）
-料理の舞台背景:
-朝のイタリアのキッチン
-```
-
 ### 90年代OVA风格高速对决动画
 
 [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc/status/2130194370192454139) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130194370192454139/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130194370192454139?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
@@ -630,6 +582,20 @@ CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated clo
 FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.
 ```
 
+### 亚历山大大帝对决成吉思汗
+
+[@TechieBySA](https://x.com/TechieBySA/status/2130278747085709601) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130278747085709601/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130278747085709601?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Alexander The Great vs. Genghis Khan in 45 seconds ⚔️🛡️
+
+Made with HappyWan on Pika:
+
+A full 45-second fight in a single generation. Try it with the two-week launch offer: 1 free generation for Starter, 5 for Creator and 10 free generations per day for Fancy.
+
+Prompt below 👇🏻
+```
+
 <a id="ad"></a>
 
 ## 广告
@@ -822,6 +788,18 @@ Try it on Pika: https://pika.art/apps/happywan?utm_source=x&utm_medium=caption&u
 Prompt in the replies
 ```
 
+### 在 Magnific 上测试 HappyWan 模型
+
+[@techhalla](https://x.com/techhalla/status/2130275041938194809) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130275041938194809/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130275041938194809?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+this new model just ended Seedance dominance
+
+HappyWan has better prompt adherence, up to 45s of gen time, supports 20k characters and it's way cheaper.
+
+tested on Magnific. Prompt 👇
+```
+
 <a id="showcase"></a>
 
 ## 模型展示
@@ -919,16 +897,16 @@ first try and it blew my mind
 created with @OiiOii_AI + prompt and assets in the comments
 ```
 
-### 高自由度生成的震撼动态视频
+### 保持面部一致的里维埃拉夏日度假视频
 
-[@mi7_crypto](https://x.com/mi7_crypto/status/2130094570792997361) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130094570792997361/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130094570792997361?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2130108527712797061) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130108527712797061/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130108527712797061?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-迫力がエゲツないぞ...( ﾟДﾟ)...
-Higgsfield HappyWanは、細かいプロンプト指示しなくても自由度をあたえてもスゴイ...( ;∀;)...
+Steal my Riviera vlog 🍋
 
-Made in Higgsfield
-↓Prompt公開中
+4 scenes, 5 references, 45 seconds, and her face never changes. Made with Higgsfield HappyWan.
+
+All prompts are in the reply, ready to copy for your own summer edit 👇
 ```
 
 ### HappyWan视频生成测试
@@ -986,4 +964,30 @@ HappyWan on Higgsfield is a a game changer Model.
 Generated this with HappyWan 1080P on @higgsfield_ai 
 
 Try it with prompt : ⬇️
+```
+
+### 超人气网红的高空跳伞直播
+
+[@mi7_crypto](https://x.com/mi7_crypto/status/2130269868784337309) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130269868784337309/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130269868784337309?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+大人気のインフルエンサー（KIRA 20）
+スカイダイビング中継...(*'▽')...ぷるぷる...
+
+Made in Higgsfield / Higgsfield HappyWan
+↓Prompt公開中
+```
+
+### 街区女牛仔的多镜头一致性长视频
+
+[@YaseenK7212](https://x.com/YaseenK7212/status/2130284048232886756) · [观看](https://www.sandbase.ai/lab/media/x/happywan/2130284048232886756/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/happywan/2130284048232886756?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+45 seconds in a single generation this actually looks insane
+
+HappyWan Prime (@HappyWanAI) is seriously impressive! Every character and timestamp stays perfectly consistent across every cut. 🤯🔥
+
+Cowgirl in the hood (Prompt below)
+
+#HappyWan
 ```

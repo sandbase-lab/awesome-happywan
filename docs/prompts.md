@@ -2,55 +2,21 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-41 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
+42 HappyWan clips whose creators shared the prompt. Open one to read the prompt, watch the clip and **Recreate** it with HappyWan on SandBase Lab. New to prompting HappyWan? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. On this collection that is often a partial prompt: several creators post the opening lines and put the rest in a reply, and some describe the workflow instead of pasting it. Open the post on X to read the thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (11)
+- [Short films](#short-film) (9)
 - [Music videos](#music-video) (2)
-- [Anime](#anime) (5)
-- [Action](#action) (5)
+- [Anime](#anime) (4)
+- [Action](#action) (6)
 - [Ads](#ad) (2)
-- [Tests & comparisons](#comparison) (5)
-- [Model showcases](#showcase) (11)
+- [Tests & comparisons](#comparison) (6)
+- [Model showcases](#showcase) (13)
 
 <a id="short-film"></a>
 
 ## Short films
-
-### A woman with an empty pistol wakes up
-
-[@heydin_ai](https://x.com/heydin_ai/status/2129988601031368956) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2129988601031368956/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2129988601031368956?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Four shots. One empty pistol. One take.
-Then she wakes up.
-
-Made with Seedance 2.5 on @dreamina_ai  Canvas.
-The Happywan and Pixverse video models are launching on Dreamina soon.
-
-Try it now: https://bit.ly/4jzTNIK 
-Prompt: https://bit.ly/3WeApJN
-
-#DreaminaCPP #DreaminaCanvas #Dreamina #DreaminaPartner
-```
-
-### Making of Nightmare thirty-second take on Dreamina Canvas
-
-[@heydin_ai](https://x.com/heydin_ai/status/2129991398774714376) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2129991398774714376/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2129991398774714376?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-How I made NIGHTMARE: one 30-second take on @dreamina_ai  Canvas, built from four images and one prompt written second by second.
-
-CapCut member? Dreamina has a thank-you gift waiting for you. Watch till the end to see how to claim it.
-
-The Happywan and Pixverse video models are launching on Dreamina soon.
-
-Try it now: https://bit.ly/4jzTNIK
-Prompt: https://bit.ly/3WeApJN
-
-#Dreamina #DreaminaCanvas #Seedance #DreaminaPartner
-```
 
 ### Peregrine falcon flight across a city
 
@@ -365,20 +331,6 @@ Claude broke it into shots and sent them to Higgsfield HappyWan through the Higg
 please watch until the purple blast!!!!
 ```
 
-### Anime cooking of aglio e olio
-
-[@YaReYaRu30Life](https://x.com/YaReYaRu30Life/status/2130185502150345202) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130185502150345202/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130185502150345202?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
-
-```text
-Higgsfield HappyWan
-Anime Cooking
-「ペペロンチーノ」
-
-指定:2Dアニメ（透明感セル）
-料理の舞台背景:
-朝のイタリアのキッチン
-```
-
 ### Retro nineties OVA high-speed battle anime
 
 [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc/status/2130194370192454139) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130194370192454139/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130194370192454139?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
@@ -630,6 +582,20 @@ CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated clo
 FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.
 ```
 
+### Alexander the Great vs Genghis Khan
+
+[@TechieBySA](https://x.com/TechieBySA/status/2130278747085709601) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130278747085709601/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130278747085709601?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+Alexander The Great vs. Genghis Khan in 45 seconds ⚔️🛡️
+
+Made with HappyWan on Pika:
+
+A full 45-second fight in a single generation. Try it with the two-week launch offer: 1 free generation for Starter, 5 for Creator and 10 free generations per day for Fancy.
+
+Prompt below 👇🏻
+```
+
 <a id="ad"></a>
 
 ## Ads
@@ -822,6 +788,18 @@ Try it on Pika: https://pika.art/apps/happywan?utm_source=x&utm_medium=caption&u
 Prompt in the replies
 ```
 
+### HappyWan model test on Magnific
+
+[@techhalla](https://x.com/techhalla/status/2130275041938194809) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130275041938194809/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130275041938194809?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+this new model just ended Seedance dominance
+
+HappyWan has better prompt adherence, up to 45s of gen time, supports 20k characters and it's way cheaper.
+
+tested on Magnific. Prompt 👇
+```
+
 <a id="showcase"></a>
 
 ## Model showcases
@@ -919,16 +897,16 @@ first try and it blew my mind
 created with @OiiOii_AI + prompt and assets in the comments
 ```
 
-### Dynamic video generation test with prompt
+### Summer Riviera vlog with consistent character face
 
-[@mi7_crypto](https://x.com/mi7_crypto/status/2130094570792997361) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130094570792997361/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130094570792997361?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+[@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2130108527712797061) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130108527712797061/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130108527712797061?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
 
 ```text
-迫力がエゲツないぞ...( ﾟДﾟ)...
-Higgsfield HappyWanは、細かいプロンプト指示しなくても自由度をあたえてもスゴイ...( ;∀;)...
+Steal my Riviera vlog 🍋
 
-Made in Higgsfield
-↓Prompt公開中
+4 scenes, 5 references, 45 seconds, and her face never changes. Made with Higgsfield HappyWan.
+
+All prompts are in the reply, ready to copy for your own summer edit 👇
 ```
 
 ### Video generation test with HappyWan
@@ -986,4 +964,30 @@ HappyWan on Higgsfield is a a game changer Model.
 Generated this with HappyWan 1080P on @higgsfield_ai 
 
 Try it with prompt : ⬇️
+```
+
+### Popular influencer skydiving live stream
+
+[@mi7_crypto](https://x.com/mi7_crypto/status/2130269868784337309) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130269868784337309/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130269868784337309?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+大人気のインフルエンサー（KIRA 20）
+スカイダイビング中継...(*'▽')...ぷるぷる...
+
+Made in Higgsfield / Higgsfield HappyWan
+↓Prompt公開中
+```
+
+### Cowgirl in the hood across scene cuts
+
+[@YaseenK7212](https://x.com/YaseenK7212/status/2130284048232886756) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130284048232886756/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/happywan/2130284048232886756?utm_source=github&utm_medium=docs&utm_campaign=awesome-happywan&utm_content=prompt-index)
+
+```text
+45 seconds in a single generation this actually looks insane
+
+HappyWan Prime (@HappyWanAI) is seriously impressive! Every character and timestamp stays perfectly consistent across every cut. 🤯🔥
+
+Cowgirl in the hood (Prompt below)
+
+#HappyWan
 ```
